@@ -2,43 +2,50 @@
   {
     "product": "The Simplest Backup Solar Setup for Beginners (Ozark Prepper ebook)",
     "price_usd": 4.99,
-    "plink_id": "plink_1UZdAYGOrrZLhOW4FsYqsuZW",
-    "url": "https://buy.stripe.com/fZu7sL0JDelf89PcHneUU0b"
+    "plink_id": "plink_1UgG3yGOrrZLhOW4fK28ODuF",
+    "url": "https://buy.stripe.com/aFa6oHcslelf4XD8r7eUU0z",
+    "active": true
   },
   {
     "product": "Starting Preps on a Tight Budget (Ozark Prepper ebook)",
     "price_usd": 9.99,
-    "plink_id": "plink_1UZdAYGOrrZLhOW4OVWUcC89",
-    "url": "https://buy.stripe.com/cNibJ1akdelfahXazfeUU0c"
+    "plink_id": "plink_1UgG3zGOrrZLhOW4XrWLnuxi",
+    "url": "https://buy.stripe.com/eVqaEX1NH7WReyd9vbeUU0A",
+    "active": true
   },
   {
     "product": "Preserve Eggs for a Year (Ozark Prepper ebook)",
     "price_usd": 9.99,
-    "plink_id": "plink_1UZdAZGOrrZLhOW4waeSd6O8",
-    "url": "https://buy.stripe.com/6oU5kD63Xcd72Pv5eVeUU0d"
+    "plink_id": "plink_1UgG3zGOrrZLhOW4cK2DIjXK",
+    "url": "https://buy.stripe.com/fZuaEX2RLa4Z75LePveUU0B",
+    "active": true
   },
   {
     "product": "Arkansas Woodsmans Field Manual (Ozark Prepper ebook)",
     "price_usd": 14.99,
-    "plink_id": "plink_1UZdAZGOrrZLhOW4XEadi6UT",
-    "url": "https://buy.stripe.com/aFa9AT8c50up89P6iZeUU0e"
+    "plink_id": "plink_1UgG40GOrrZLhOW4GnN2UDQU",
+    "url": "https://buy.stripe.com/cNi14nfEx4KFfChePveUU0C",
+    "active": true
   },
   {
     "product": "DIY 5-Gallon Water Filter (Ozark Prepper ebook)",
     "price_usd": 14.99,
-    "plink_id": "plink_1UZdAaGOrrZLhOW4uPvJT7PJ",
-    "url": "https://buy.stripe.com/4gM28rdwp3GB89P7n3eUU0f"
+    "plink_id": "plink_1UgG40GOrrZLhOW4DDPAmyvD",
+    "url": "https://buy.stripe.com/6oUcN5boh3GBgGlazfeUU0D",
+    "active": true
   },
   {
     "product": "Ozark Prepper Bundle - All 5 Ebooks",
     "price_usd": 36.99,
-    "plink_id": "plink_1UZdAaGOrrZLhOW4KHHoRirZ",
-    "url": "https://buy.stripe.com/eVq9ATakdelfbm15eVeUU0g"
+    "plink_id": "plink_1UgG41GOrrZLhOW4fr02wDTN",
+    "url": "https://buy.stripe.com/14A5kD63Xb93gGlgXDeUU0E",
+    "active": true
   },
   {
     "product": "Ozark Prepper Emergency Checklist (printable quick-reference)",
     "price_usd": 4.99,
-    "plink_id": "plink_1Ua2bpGOrrZLhOW4ChfKrS97",
-    "url": "https://buy.stripe.com/bJe28r9g93GBfCh4aReUU0u"
+    "plink_id": "plink_1UgG41GOrrZLhOW4OeR87ebF",
+    "url": "https://buy.stripe.com/eVq00j3VPdhbfChgXDeUU0F",
+    "active": true
   }
 ]

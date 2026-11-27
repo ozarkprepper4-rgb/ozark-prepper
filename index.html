@@ -2,19 +2,75 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>Ozark Prepper — Storefront Closed</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ozark Prepper — Storefront Open (Ebook Checkout)</title>
 <style>
-  body{font-family:sans-serif;text-align:center;padding:60px;background:#fff;color:#222}
-  h1{color:#900}
-  .msg{max-width:620px;margin:20px auto;font-size:1.1rem}
+  :root{
+    --green:#2e5339; --green2:#3d6a47; --ink:#222; --muted:#555; --bg:#f5f2ea; --card:#fff; --line:#ddd; --buy:#1f6f43;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  header{background:var(--green);color:#fff;padding:22px 20px;text-align:center}
+  header h1{margin:0;font-size:1.6rem}
+  header p{margin:4px 0 0;color:#cfe3d4}
+  .wrap{max-width:860px;margin:0 auto;padding:24px 16px}
+  h2{color:var(--green2);border-bottom:2px solid var(--green);padding-bottom:6px;margin:28px 0 14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+  .book{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .book .name{font-weight:600;margin-bottom:4px}
+  .book .price{font-weight:700;color:var(--green2);font-size:.95rem;margin-bottom:10px}
+  .buy{display:inline-block;background:var(--buy);color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600}
+  .buy:hover{background:#165533}
+  .badge{display:inline-block;background:var(--green);color:#fff;font-size:.78rem;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px}
+  .note{color:var(--muted);font-size:.92rem;margin-top:18px}
+  .end{padding:40px 0;text-align:center;color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
-  <h1>Ozark Prepper — Closed</h1>
-  <div class="msg">
-    <p>The Ozark Prepper storefront is temporarily closed.</p>
-    <p>All ebooks, checkout, and delivery pages are offline while the site is being retired.</p>
-    <p>Please check back later for updates.</p>
+<header>
+  <h1>Ozark Prepper — Storefront Open</h1>
+  <p>Ebooks for sale. All 5 guides, delivered as PDF and EPUB after a single click.</p>
+</header>
+<div class="wrap">
+  <div class="grid">
+    <div class="book">
+      <div class="name">The Simplest Backup Solar Setup for Beginners</div>
+      <div class="price">$4.99</div>
+      <a class="buy" href="https://buy.stripe.com/aFa6oHcslelf4XD8r7eUU0z">Buy — $4.99</a>
+    </div>
+    <div class="book">
+      <div class="name">Starting Preps on a Tight Budget</div>
+      <div class="price">$9.99</div>
+      <a class="buy" href="https://buy.stripe.com/eVqaEX1NH7WReyd9vbeUU0A">Buy — $9.99</a>
+    </div>
+    <div class="book">
+      <div class="name">How to Preserve Eggs for a Year Without Refrigeration</div>
+      <div class="price">$9.99</div>
+      <a class="buy" href="https://buy.stripe.com/fZuaEX2RLa4Z75LePveUU0B">Buy — $9.99</a>
+    </div>
+    <div class="book">
+      <div class="name">Arkansas Woodsmans Field Manual</div>
+      <div class="price">$14.99</div>
+      <a class="buy" href="https://buy.stripe.com/cNi14nfEx4KFfChePveUU0C">Buy — $14.99</a>
+    </div>
+    <div class="book">
+      <div class="name">DIY 5-Gallon Water Filter</div>
+      <div class="price">$14.99</div>
+      <a class="buy" href="https://buy.stripe.com/6oUcN5boh3GBgGlazfeUU0D">Buy — $14.99</a>
+    </div>
+    <div class="book">
+      <div class="name">Ozark Prepper Bundle — All 5 Ebooks</div>
+      <div class="price">$36.99</div>
+      <a class="buy" href="https://buy.stripe.com/14A5kD63Xb93gGlgXDeUU0E">Buy — $36.99</a>
+    </div>
+    <div class="book">
+      <div class="name">Ozark Prepper Emergency Checklist (printable)</div>
+      <div class="price">$4.99</div>
+      <a class="buy" href="https://buy.stripe.com/eVq00j3VPdhbfChgXDeUU0F">Buy — $4.99</a>
+    </div>
   </div>
+  <p class="note">Prices in USD and shown before you pay. Payments are processed by Stripe — we never see or store your card number. Ebooks arrive by email within minutes. If a file does not open for you, a full refund is available within 14 days.</p>
+</div>
+<p class="end">Ozark Prepper — honest, practical guides for prepping for real life.</p>
 </body>
 </html>
