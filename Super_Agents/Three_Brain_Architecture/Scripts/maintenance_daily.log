@@ -1,0 +1,165 @@
+[2026-11-27T15:01:24.144555+00:00] === scripts_present ===
+[2026-11-27T15:01:24.144555+00:00] === scripts_present ===
+[2026-11-27T15:01:24.144687+00:00]   check_json.py: present
+[2026-11-27T15:01:24.144687+00:00]   check_json.py: present
+[2026-11-27T15:01:24.144738+00:00]   check_loop.py: present
+[2026-11-27T15:01:24.144738+00:00]   check_loop.py: present
+[2026-11-27T15:01:24.144800+00:00]   check_queue.py: present
+[2026-11-27T15:01:24.144800+00:00]   check_queue.py: present
+[2026-11-27T15:01:24.144855+00:00]   loop_decision.py: present
+[2026-11-27T15:01:24.144855+00:00]   loop_decision.py: present
+[2026-11-27T15:01:24.144882+00:00] === json_valid ===
+[2026-11-27T15:01:24.144882+00:00] === json_valid ===
+[2026-11-27T15:01:24.145508+00:00]   loop_decisions.json: valid JSON (102052 bytes)
+[2026-11-27T15:01:24.145508+00:00]   loop_decisions.json: valid JSON (102052 bytes)
+[2026-11-27T15:01:24.145613+00:00]   task_queue.json: valid JSON (860 bytes)
+[2026-11-27T15:01:24.145613+00:00]   task_queue.json: valid JSON (860 bytes)
+[2026-11-27T15:01:24.145645+00:00] === loop_state ===
+[2026-11-27T15:01:24.145645+00:00] === loop_state ===
+[2026-11-27T15:01:24.146132+00:00]   phases on record: 6
+[2026-11-27T15:01:24.146132+00:00]   phases on record: 6
+[2026-11-27T15:01:24.146170+00:00]   verify check-passed: 4/4
+[2026-11-27T15:01:24.146170+00:00]   verify check-passed: 4/4
+[2026-11-27T15:01:24.146194+00:00]   recovery_was_needed: False
+[2026-11-27T15:01:24.146194+00:00]   recovery_was_needed: False
+[2026-11-27T15:01:24.146221+00:00] === task_queue ===
+[2026-11-27T15:01:24.146221+00:00] === task_queue ===
+[2026-11-27T15:01:24.146290+00:00]   total tasks: 2
+[2026-11-27T15:01:24.146290+00:00]   total tasks: 2
+[2026-11-27T15:01:24.146315+00:00]   pending tasks: 2
+[2026-11-27T15:01:24.146315+00:00]   pending tasks: 2
+[2026-11-27T15:01:24.146335+00:00]     - 1 [blocked] destiny/work: buy-side exposure without social media (trend-scout decision id=A2
+[2026-11-27T15:01:24.146335+00:00]     - 1 [blocked] destiny/work: buy-side exposure without social media (trend-scout decision id=A2
+[2026-11-27T15:01:24.146360+00:00]     - 2 [blocked] destiny/work: buy-side exposure without social media (trend-scout decision id=A2
+[2026-11-27T15:01:24.146360+00:00]     - 2 [blocked] destiny/work: buy-side exposure without social media (trend-scout decision id=A2
+[2026-11-27T15:01:24.146382+00:00] === trend_notes ===
+[2026-11-27T15:01:24.146382+00:00] === trend_notes ===
+[2026-11-27T15:01:24.146662+00:00]   latest note: 2026-11-27_home-agent-36kr.md (760 bytes)
+[2026-11-27T15:01:24.146662+00:00]   latest note: 2026-11-27_home-agent-36kr.md (760 bytes)
+[2026-11-27T15:01:24.146698+00:00] === lessons ===
+[2026-11-27T15:01:24.146698+00:00] === lessons ===
+[2026-11-27T15:01:24.146919+00:00]   lesson files: 7
+[2026-11-27T15:01:24.146919+00:00]   lesson files: 7
+[2026-11-27T15:01:24.146959+00:00]     - KiuWkRnJxNs_lesson.md
+[2026-11-27T15:01:24.146959+00:00]     - KiuWkRnJxNs_lesson.md
+[2026-11-27T15:01:24.146989+00:00]     - q19jqHp-zJc_lesson.md
+[2026-11-27T15:01:24.146989+00:00]     - q19jqHp-zJc_lesson.md
+[2026-11-27T15:01:24.147015+00:00]     - xgycmR8-PQY_lesson.md
+[2026-11-27T15:01:24.147015+00:00]     - xgycmR8-PQY_lesson.md
+[2026-11-27T15:01:24.147040+00:00]     - bkDiD8P8TnU_lesson.md
+[2026-11-27T15:01:24.147040+00:00]     - bkDiD8P8TnU_lesson.md
+[2026-11-27T15:01:24.147063+00:00]     - qZJgIdi02qQ_lesson.md
+[2026-11-27T15:01:24.147063+00:00]     - qZJgIdi02qQ_lesson.md
+[2026-11-27T15:01:24.147086+00:00]     - llc_trust_protection_lesson.md
+[2026-11-27T15:01:24.147086+00:00]     - llc_trust_protection_lesson.md
+[2026-11-27T15:01:24.147108+00:00]     - uerEG_yigco_lesson.md
+[2026-11-27T15:01:24.147108+00:00]     - uerEG_yigco_lesson.md
+[2026-11-27T15:01:24.147131+00:00] === logs_writable ===
+[2026-11-27T15:01:24.147131+00:00] === logs_writable ===
+--- maintenance daily run ---
+[2026-11-27T15:01:24.147163+00:00]   append to maintenance_daily.log: OK
+[2026-11-27T15:01:24.147163+00:00]   append to maintenance_daily.log: OK
+[2026-11-27T15:01:24.147183+00:00] === MAINTENANCE SUMMARY: PASS ===
+[2026-11-27T15:01:24.147183+00:00] === MAINTENANCE SUMMARY: PASS ===
+[2026-11-27T15:01:24.147211+00:00] === END daily maintenance, exit=0 ===
+[2026-11-27T15:01:24.147211+00:00] === END daily maintenance, exit=0 ===
+[2026-11-28T15:00:24.162878+00:00] === scripts_present ===
+[2026-11-28T15:00:24.162878+00:00] === scripts_present ===
+[2026-11-28T15:00:24.163279+00:00]   check_json.py: present
+[2026-11-28T15:00:24.163279+00:00]   check_json.py: present
+[2026-11-28T15:00:24.163384+00:00]   check_loop.py: present
+[2026-11-28T15:00:24.163384+00:00]   check_loop.py: present
+[2026-11-28T15:00:24.163452+00:00]   check_queue.py: present
+[2026-11-28T15:00:24.163452+00:00]   check_queue.py: present
+[2026-11-28T15:00:24.163499+00:00]   loop_decision.py: present
+[2026-11-28T15:00:24.163499+00:00]   loop_decision.py: present
+[2026-11-28T15:00:24.163528+00:00] === json_valid ===
+[2026-11-28T15:00:24.163528+00:00] === json_valid ===
+[2026-11-28T15:00:24.164918+00:00]   loop_decisions.json: valid JSON (101459 bytes)
+[2026-11-28T15:00:24.164918+00:00]   loop_decisions.json: valid JSON (101459 bytes)
+[2026-11-28T15:00:24.165288+00:00]   task_queue.json: valid JSON (860 bytes)
+[2026-11-28T15:00:24.165288+00:00]   task_queue.json: valid JSON (860 bytes)
+[2026-11-28T15:00:24.165345+00:00] === loop_state ===
+[2026-11-28T15:00:24.165345+00:00] === loop_state ===
+[2026-11-28T15:00:24.166096+00:00]   phases on record: 5
+[2026-11-28T15:00:24.166096+00:00]   phases on record: 5
+[2026-11-28T15:00:24.166157+00:00]   verify check-passed: 4/4
+[2026-11-28T15:00:24.166157+00:00]   verify check-passed: 4/4
+[2026-11-28T15:00:24.166199+00:00]   recovery_was_needed: False
+[2026-11-28T15:00:24.166199+00:00]   recovery_was_needed: False
+[2026-11-28T15:00:24.166249+00:00] === task_queue ===
+[2026-11-28T15:00:24.166249+00:00] === task_queue ===
+[2026-11-28T15:00:24.166369+00:00]   total tasks: 2
+[2026-11-28T15:00:24.166369+00:00]   total tasks: 2
+[2026-11-28T15:00:24.166412+00:00]   pending tasks: 2
+[2026-11-28T15:00:24.166412+00:00]   pending tasks: 2
+[2026-11-28T15:00:24.166453+00:00]     - 1 [blocked] destiny/work: buy-side exposure without social media (trend-scout decision id=A2
+[2026-11-28T15:00:24.166453+00:00]     - 1 [blocked] destiny/work: buy-side exposure without social media (trend-scout decision id=A2
+[2026-11-28T15:00:24.166498+00:00]     - 2 [blocked] destiny/work: buy-side exposure without social media (trend-scout decision id=A2
+[2026-11-28T15:00:24.166498+00:00]     - 2 [blocked] destiny/work: buy-side exposure without social media (trend-scout decision id=A2
+[2026-11-28T15:00:24.166538+00:00] === trend_notes ===
+[2026-11-28T15:00:24.166538+00:00] === trend_notes ===
+[2026-11-28T15:00:24.167075+00:00]   latest note: 2026-11-28_prepper-homestead-home-automation-ai-trends.md (2417 bytes)
+[2026-11-28T15:00:24.167075+00:00]   latest note: 2026-11-28_prepper-homestead-home-automation-ai-trends.md (2417 bytes)
+[2026-11-28T15:00:24.167151+00:00] === lessons ===
+[2026-11-28T15:00:24.167151+00:00] === lessons ===
+[2026-11-28T15:00:24.167407+00:00]   lesson files: 7
+[2026-11-28T15:00:24.167407+00:00]   lesson files: 7
+[2026-11-28T15:00:24.167472+00:00]     - KiuWkRnJxNs_lesson.md
+[2026-11-28T15:00:24.167472+00:00]     - KiuWkRnJxNs_lesson.md
+[2026-11-28T15:00:24.167527+00:00]     - q19jqHp-zJc_lesson.md
+[2026-11-28T15:00:24.167527+00:00]     - q19jqHp-zJc_lesson.md
+[2026-11-28T15:00:24.167575+00:00]     - xgycmR8-PQY_lesson.md
+[2026-11-28T15:00:24.167575+00:00]     - xgycmR8-PQY_lesson.md
+[2026-11-28T15:00:24.167619+00:00]     - bkDiD8P8TnU_lesson.md
+[2026-11-28T15:00:24.167619+00:00]     - bkDiD8P8TnU_lesson.md
+[2026-11-28T15:00:24.167666+00:00]     - qZJgIdi02qQ_lesson.md
+[2026-11-28T15:00:24.167666+00:00]     - qZJgIdi02qQ_lesson.md
+[2026-11-28T15:00:24.167713+00:00]     - llc_trust_protection_lesson.md
+[2026-11-28T15:00:24.167713+00:00]     - llc_trust_protection_lesson.md
+[2026-11-28T15:00:24.167760+00:00]     - uerEG_yigco_lesson.md
+[2026-11-28T15:00:24.167760+00:00]     - uerEG_yigco_lesson.md
+[2026-11-28T15:00:24.167820+00:00] === logs_writable ===
+[2026-11-28T15:00:24.167820+00:00] === logs_writable ===
+--- maintenance daily run ---
+[2026-11-28T15:00:24.167897+00:00]   append to maintenance_daily.log: OK
+[2026-11-28T15:00:24.167897+00:00]   append to maintenance_daily.log: OK
+[2026-11-28T15:00:24.167939+00:00] === MAINTENANCE SUMMARY: PASS ===
+[2026-11-28T15:00:24.167939+00:00] === MAINTENANCE SUMMARY: PASS ===
+[2026-11-28T15:00:24.167975+00:00] === END daily maintenance, exit=0 ===
+[2026-11-28T15:00:24.167975+00:00] === END daily maintenance, exit=0 ===
+[2026-11-28T20:58:06.933492+00:00] === scripts_present ===
+[2026-11-28T20:58:06.933637+00:00]   check_json.py: present
+[2026-11-28T20:58:06.933701+00:00]   check_loop.py: present
+[2026-11-28T20:58:06.933753+00:00]   check_queue.py: present
+[2026-11-28T20:58:06.933831+00:00]   loop_decision.py: present
+[2026-11-28T20:58:06.933866+00:00] === json_valid ===
+[2026-11-28T20:58:06.934563+00:00]   loop_decisions.json: valid JSON (117109 bytes)
+[2026-11-28T20:58:06.934672+00:00]   task_queue.json: valid JSON (860 bytes)
+[2026-11-28T20:58:06.934710+00:00] === loop_state ===
+[2026-11-28T20:58:06.935377+00:00]   phases on record: 5
+[2026-11-28T20:58:06.935439+00:00]   verify check-passed: 4/4
+[2026-11-28T20:58:06.935478+00:00]   recovery_was_needed: False
+[2026-11-28T20:58:06.935519+00:00] === task_queue ===
+[2026-11-28T20:58:06.935608+00:00]   total tasks: 2
+[2026-11-28T20:58:06.935644+00:00]   pending tasks: 2
+[2026-11-28T20:58:06.935677+00:00]     - 1 [blocked] destiny/work: buy-side exposure without social media (trend-scout decision id=A2
+[2026-11-28T20:58:06.935713+00:00]     - 2 [blocked] destiny/work: buy-side exposure without social media (trend-scout decision id=A2
+[2026-11-28T20:58:06.935747+00:00] === trend_notes ===
+[2026-11-28T20:58:06.936090+00:00]   latest note: 2026-11-28_prepper-homestead-home-automation-ai-trends.md (2417 bytes)
+[2026-11-28T20:58:06.936134+00:00] === lessons ===
+[2026-11-28T20:58:06.936311+00:00]   lesson files: 9
+[2026-11-28T20:58:06.936359+00:00]     - KiuWkRnJxNs_lesson.md
+[2026-11-28T20:58:06.936397+00:00]     - q19jqHp-zJc_lesson.md
+[2026-11-28T20:58:06.936432+00:00]     - xgycmR8-PQY_lesson.md
+[2026-11-28T20:58:06.936466+00:00]     - HJBK4X8kz2Q_lesson.md
+[2026-11-28T20:58:06.936498+00:00]     - bkDiD8P8TnU_lesson.md
+[2026-11-28T20:58:06.936530+00:00]     - qZJgIdi02qQ_lesson.md
+[2026-11-28T20:58:06.936561+00:00]     - llc_trust_protection_lesson.md
+[2026-11-28T20:58:06.936591+00:00]     - uerEG_yigco_lesson.md
+[2026-11-28T20:58:06.936620+00:00]     - _CuibYl_Fh0_lesson.md
+[2026-11-28T20:58:06.936650+00:00] === logs_writable ===
+--- maintenance daily run ---
+[2026-11-28T20:58:06.936691+00:00]   append to maintenance_daily.log: OK
+[2026-11-28T20:58:06.936720+00:00] === MAINTENANCE SUMMARY: PASS ===
+[2026-11-28T20:58:06.936747+00:00] === END daily maintenance, exit=0 ===

@@ -1,0 +1,10 @@
+[
+  {"name": "onboarding-continue",            "reason": "dispatcher paused - money and outreach paused"},
+  {"name": "ozark-whole-system-test",        "reason": "dispatcher paused - money and outreach paused"},
+  {"name": "readiness-check-daily",          "reason": "dispatcher paused - money and outreach paused"},
+  {"name": "e2e-verification-daily",         "reason": "dispatcher paused - money and outreach paused"},
+  {"name": "ozark-trend-scouter",            "reason": "dispatcher paused - money and outreach paused"},
+  {"name": "destiny-work-decision-loop",     "reason": "dispatcher paused - money and outreach paused"},
+  {"name": "ozark-maintenance-daily",        "reason": "dispatcher paused - money and outreach paused"},
+  {"name": "ozark-maintenance-weekly",       "reason": "dispatcher paused - money and outreach paused"}
+]

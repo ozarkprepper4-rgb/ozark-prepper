@@ -1,0 +1,1 @@
+/home/destiny/Obsidian/Neil SOUL.md

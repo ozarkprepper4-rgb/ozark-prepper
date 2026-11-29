@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "task": "destiny/work: buy-side exposure without social media (trend-scout decision id=A2)",
+    "action": "Feed the site to free directories / free listing pools",
+    "status": "blocked",
+    "department": "work-loop",
+    "created": "2026-11-27T02:03:52.175653+00:00",
+    "verification_note": "Worker execution failed; automatic retry disabled.",
+    "paused_at": "2026-11-27T02:03:52.966168+00:00"
+  },
+  {
+    "id": 2,
+    "task": "destiny/work: buy-side exposure without social media (trend-scout decision id=A2)",
+    "action": "Feed the site to free directories / free listing pools",
+    "status": "blocked",
+    "department": "work-loop",
+    "created": "2026-11-27T14:00:35.721058+00:00",
+    "verification_note": "Worker execution failed; automatic retry disabled.",
+    "paused_at": "2026-11-27T14:00:45.420635+00:00"
+  }
+]

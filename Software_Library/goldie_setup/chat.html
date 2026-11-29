@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destiny — Talk to me</title>
+<style>
+:root{
+  --bg:#0f1720;
+  --card:#18232f;
+  --line:#2a3a4b;
+  --text:#f2f6fa;
+  --dim:#9fb2c4;
+  --gold:#f5c542;
+  --green:#4ade80;
+  --red:#f87171;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font:20px/1.45 system-ui,Segoe UI,Arial,sans-serif;
+}
+header{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  padding:14px 22px;
+  border-bottom:1px solid var(--line);
+}
+header h1{margin:0;font-size:32px;color:var(--gold)}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
+.dot.off{background:var(--red);box-shadow:0 0 10px var(--red)}
+main{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;padding:18px 22px}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+.col{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h2{margin:0 0 10px;font-size:22px;color:var(--gold)}
+#log{height:42vh;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:4px}
+.msg{padding:12px 16px;border-radius:14px;max-width:90%;white-space:pre-wrap}
+.me{align-self:flex-end;background:#27527a}
+.her{align-self:flex-start;background:#223445;border:1px solid var(--line)}
+.row{display:flex;gap:10px;margin-top:12px}
+textarea{flex:1;font:inherit;padding:12px;border-radius:12px;border:1px solid var(--line);background:#0f1720;color:var(--text);min-height:64px;resize:none}
+button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:0 24px;cursor:pointer;background:var(--gold);color:#111}
+button:disabled{opacity:.5}
+.big{font-size:48px;font-weight:800;color:var(--green)}
+.pill{display:inline-block;background:#223445;border:1px solid var(--line);border-radius:999px;padding:4px 14px;margin:3px;font-size:17px}
+.item{padding:7px 0;border-bottom:1px solid var(--line);font-size:18px}
+.item:last-child{border:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{text-align:center;background:#101b26;border-radius:12px;padding:10px}
+.stat b{display:block;font-size:30px;color:var(--green)}
+.stat small{color:var(--dim);font-size:16px}
+</style>
+</head>
+<body>
+<header>
+  <div class="dot" id="dot"></div>
+  <h1>Destiny</h1>
+  <span id="status" style="color:var(--dim)">...</span>
+</header>
+<main>
+  <div class="col">
+    <div class="card">
+      <h2>Talk to Destiny</h2>
+      <div id="log"></div>
+      <div class="row">
+        <textarea id="box" placeholder="Say anything, in your own words..."></textarea>
+        <button id="send">Send</button>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <h2>Her day</h2>
+      <div id="day"></div>
+    </div>
+    <div class="card">
+      <h2>Her team</h2>
+      <div class="big" id="teamcount">0</div>
+      <div id="teamgroups"></div>
+    </div>
+    <div class="card">
+      <h2>Her health</h2>
+      <div class="grid2">
+        <div class="stat"><b id="disk">-</b><small>Disk used</small></div>
+        <div class="stat"><b id="ram">-</b><small>Memory used</small></div>
+        <div class="stat"><b id="backup">-</b><small>Last backup</small></div>
+        <div class="stat"><b>&#9989;</b><small id="nicole">Nicole's note</small></div>
+      </div>
+    </div>
+  </div>
+</main>
+<script>
+const LOG_URL = "http://127.0.0.1:8100/";
+const SEND_URL = "http://127.0.0.1:8100/send";
+
+let msgs = [];
+
+function addMsg(text, isMe) {
+  const div = document.createElement("div");
+  div.className = "msg " + (isMe ? "me" : "her");
+  div.textContent = text;
+  document.getElementById("log").appendChild(div);
+  div.scrollIntoView({behavior:"smooth", block:"end"});
+  msgs.push({text, isMe});
+}
+
+async function fetchDay() {
+  try {
+    const r = await fetch("http://127.0.0.1:8100/day");
+    const d = await r.json();
+    const day = document.getElementById("day");
+    day.innerHTML = "";
+    for (const [k,v] of Object.entries(d)) {
+      const p = document.createElement("div");
+      p.className = "item";
+      p.innerHTML = `<b>${k}</b>: ${v}`;
+      day.appendChild(p);
+    }
+  } catch(e) {}
+}
+
+async function fetchTeam() {
+  try {
+    const r = await fetch("http://127.0.0.1:8100/team");
+    const d = await r.json();
+    document.getElementById("teamcount").textContent = d.count || 0;
+    const groups = document.getElementById("teamgroups");
+    groups.innerHTML = "";
+    for (const [g, members] of Object.entries(d.groups || {})) {
+      const div = document.createElement("div");
+      div.className = "pill";
+      div.textContent = g + " (" + members.length + ")";
+      groups.appendChild(div);
+    }
+  } catch(e) {}
+}
+
+async function fetchHealth() {
+  try {
+    const r = await fetch("http://127.0.0.1:8100/health");
+    const d = await r.json();
+    document.getElementById("disk").textContent = d.disk || "-";
+    document.getElementById("ram").textContent = d.ram || "-";
+    document.getElementById("backup").textContent = d.backup || "-";
+    document.getElementById("nicole").textContent = d.nicole || "";
+  } catch(e) {}
+}
+
+document.getElementById("send").onclick = async () => {
+  const box = document.getElementById("box");
+  const text = box.value.trim();
+  if (!text) return;
+  addMsg(text, true);
+  box.value = "";
+  try {
+    const r = await fetch("http://127.0.0.1:8100/send", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({text: text})
+    });
+    const resp = await r.json();
+    if (resp.response) {
+      addMsg(resp.response, false);
+    } else {
+      addMsg("No response from server.", false);
+    }
+  } catch(e) {
+    addMsg("Error: " + e, false);
+  }
+};
+
+// Auto-refresh dashboard every 5 seconds
+setInterval(() => {
+  fetchDay();
+  fetchTeam();
+  fetchHealth();
+}, 5000);
+
+// Initial load
+fetchDay();
+fetchTeam();
+fetchHealth();
+</script>
+</body>
+</html>

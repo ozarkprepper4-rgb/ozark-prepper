@@ -1,0 +1,624 @@
+{
+ "timestamp": "2026-11-28 03:57:59 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (2005 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 03:57:59 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": false,
+ "details": "NOT A KDBX FILE: first 4 bytes are 03d9a29a (expected KP\\x03\\x04)",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 03:57:59 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": false,
+ "details": "MISSING STRIPE KEY: STRIPE_PUBLISHABLE_KEY not found in vault",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 03:57:59 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=84b6e13709aa3369",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 03:57:59 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": false,
+ "details": "NOT A VALID KDBX: 03d9a29a67fb",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 03:57:59 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_035759.kdbx (2005 bytes, sha256=84b6e13709aa3369...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:09:37 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:09:37 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": false,
+ "details": "NOT A VALID KDBX: Failed to load key file /var/lib/vaultkeeper/store/master.key: Permission denied",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:09:37 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:09:37 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:09:37 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": false,
+ "details": "NOT A VALID KDBX: 03d9a29a67fb",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:09:37 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_050937.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": false,
+ "details": "NOT A VALID KDBX: Failed to load key file /var/lib/vaultkeeper/store/master.key: Permission denied",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:10:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": false,
+ "details": "NOT A VALID KDBX: 03d9a29a67fb",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:10:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_051025.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:32 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:32 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": false,
+ "details": "NOT A VALID KDBX: Failed to load key file /var/lib/vaultkeeper/store/master.key: Permission denied",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:10:32 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:32 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:32 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": false,
+ "details": "NOT A VALID KDBX: 03d9a29a67fb",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:10:32 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_051032.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:38 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:38 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": false,
+ "details": "NOT A VALID KDBX: Failed to load key file /var/lib/vaultkeeper/store/master.key: Permission denied",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:10:38 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:38 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:10:38 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": false,
+ "details": "NOT A VALID KDBX: 03d9a29a67fb",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:10:38 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_051038.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:11:35 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:11:35 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": false,
+ "details": "NOT A VALID KDBX: Failed to load key file /var/lib/vaultkeeper/store/master.key: Permission denied",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:11:35 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:11:35 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:11:35 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": false,
+ "details": "NOT A VALID KDBX: 03d9a29a67fb",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:11:35 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_051135.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:11:58 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:11:58 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": false,
+ "details": "NOT A VALID KDBX: Failed to load key file /var/lib/vaultkeeper/store/master.key: Permission denied",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:11:58 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:11:58 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:11:58 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": false,
+ "details": "NOT A VALID KDBX: 03d9a29a67fb",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:11:58 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_051158.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:12:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:12:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": false,
+ "details": "NOT A VALID KDBX: Failed to load key file /var/lib/vaultkeeper/store/master.key: Permission denied",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:12:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:12:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:12:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": false,
+ "details": "NOT A VALID KDBX: 03d9a29a67fb",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:12:25 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_051225.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:15:15 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:15:15 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": false,
+ "details": "NOT A KDBX FILE: first 4 bytes are 03d9a29a",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:15:16 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:15:16 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:15:16 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": false,
+ "details": "NOT A VALID KDBX: 03d9a29a67fb",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:15:16 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_051516.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:16:03 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:16:03 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": false,
+ "details": "NOT A KDBX FILE: first 4 bytes are 03d9a29a",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:16:03 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:16:03 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:16:03 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": false,
+ "details": "NOT A VALID KDBX: 03d9a29a67fb",
+ "status": "FAIL"
+}
+{
+ "timestamp": "2026-11-28 05:16:03 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_051603.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:20:56 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:20:56 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": true,
+ "details": "VAULT TYPE OK: Keepass KDBX file detected (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:20:56 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:20:56 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:20:56 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": true,
+ "details": "PLACEBOR PROTECTION OK: vault is valid Keepass KDBX (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:20:56 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_052056.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:11 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:11 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": true,
+ "details": "VAULT TYPE OK: Keepass KDBX file detected (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:11 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:11 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:11 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": true,
+ "details": "PLACEBOR PROTECTION OK: vault is valid Keepass KDBX (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:11 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_052911.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:39 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_exists",
+ "success": true,
+ "details": "VAULT OK: real vault present at /home/destiny/secure_vault.kdbx (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:39 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_type",
+ "success": true,
+ "details": "VAULT TYPE OK: Keepass KDBX file detected (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:39 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_contents",
+ "success": true,
+ "details": "VAULT CONTENTS OK: Stripe key present (yes), email present (yes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:39 -0600",
+ "agent": "Vault_Protector",
+ "action": "verify_vault_integrity",
+ "success": true,
+ "details": "FINGERPRINT RECORDED: first-seen sha256=118cbd3ec55df7f8",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:39 -0600",
+ "agent": "Vault_Protector",
+ "action": "check_placeholder_protection",
+ "success": true,
+ "details": "PLACEBOR PROTECTION OK: vault is valid Keepass KDBX (4967 bytes)",
+ "status": "OK"
+}
+{
+ "timestamp": "2026-11-28 05:29:39 -0600",
+ "agent": "Vault_Protector",
+ "action": "backup_vault",
+ "success": true,
+ "details": "BACKUP OK: /home/destiny/Obsidian/Destiny/Archive/secure_vault_protected_20261128_052939.kdbx (4967 bytes, sha256=118cbd3ec55df7f8...)",
+ "status": "OK"
+}

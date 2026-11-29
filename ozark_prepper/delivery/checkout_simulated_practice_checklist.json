@@ -1,0 +1,9 @@
+{
+  "event": "simulated_checkout",
+  "mode": "test",
+  "product": "ozark_prepper_emergency_checklist_practice_test.pdf",
+  "offer": "The Home Backup Prep Checklist ($7.00, Payhip Free Forever)",
+  "price": 7.00,
+  "currency": "USD",
+  "test_mode": true
+}

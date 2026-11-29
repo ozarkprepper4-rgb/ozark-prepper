@@ -1,0 +1,6 @@
+### LOOP WATCHDOG 2026-11-22 16:58:35 ###
+### job test-failed-job (active) #1 ###
+  history: failed (2026-11-22T08:00:00.000000-06:00  failed)
+  RETRY: last run failed; repair first, then one-shot
+  script MISSING: /home/destiny/.hermes/scripts/test_script.sh
+  FIX FAILED: no known-good backup for test-failed-job

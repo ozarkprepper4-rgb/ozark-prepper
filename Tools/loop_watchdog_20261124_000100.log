@@ -1,0 +1,69 @@
+### LOOP WATCHDOG 2026-11-24 00:01:00 ###
+### job onboarding-continue (paused) #1 ###
+  SKIP (dispatcher hold - money/outreach paused): /home/destiny/Obsidian/Destiny/Tools/dispatcher_hold_2026-11-22.json
+  next run: 2026-11-02T22:17:14.374162-06:00
+### job lead-reply-watch (paused) #2 ###
+  SKIP (paused - not authorized): no repairs
+  next run: 2026-11-13T21:32:04.239430-06:00
+### job Burn ban page daily refresh (paused) #3 ###
+  SKIP (paused - not authorized): no repairs
+  next run: 2026-11-14T07:30:00-06:00
+### job ozark-whole-system-test (paused) #4 ###
+  SKIP (dispatcher hold - money/outreach paused): /home/destiny/Obsidian/Destiny/Tools/dispatcher_hold_2026-11-22.json
+  next run: 2026-11-13T22:01:29.074418-06:00
+### job tidy-scan-repeat (active) #5 ###
+  history: completed (2026-11-23T22:24:48.399992-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job victoria-daily-jobs (active) #6 ###
+  history: completed (2026-11-23T08:00:41.028700-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job First-sale watcher (Stripe -> Revenue Ledger) (active) #7 ###
+  history: completed (2026-11-23T08:00:41.359648-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job readiness-check-daily (active) #8 ###
+  SKIP (dispatcher hold - money/outreach paused): /home/destiny/Obsidian/Destiny/Tools/dispatcher_hold_2026-11-22.json
+  next run: 2026-11-24T08:00:00-06:00
+### job e2e-verification-daily (active) #9 ###
+  SKIP (dispatcher hold - money/outreach paused): /home/destiny/Obsidian/Destiny/Tools/dispatcher_hold_2026-11-22.json
+  next run: 2026-11-24T09:00:00-06:00
+### job ozark-trend-scouter (active) #10 ###
+  SKIP (dispatcher hold - money/outreach paused): /home/destiny/Obsidian/Destiny/Tools/dispatcher_hold_2026-11-22.json
+  next run: 2026-11-24T08:00:00-06:00
+### job destiny-work-decision-loop (active) #11 ###
+  SKIP (dispatcher hold - money/outreach paused): /home/destiny/Obsidian/Destiny/Tools/dispatcher_hold_2026-11-22.json
+  next run: 2026-11-24T08:00:00-06:00
+### job ozark-maintenance-daily (active) #12 ###
+  SKIP (dispatcher hold - money/outreach paused): /home/destiny/Obsidian/Destiny/Tools/dispatcher_hold_2026-11-22.json
+  next run: 2026-11-24T09:00:00-06:00
+### job ozark-maintenance-weekly (active) #13 ###
+  SKIP (dispatcher hold - money/outreach paused): /home/destiny/Obsidian/Destiny/Tools/dispatcher_hold_2026-11-22.json
+  next run: 2026-11-30T09:00:00-06:00
+### job forecast_daily (active) #14 ###
+  history: completed (2026-11-23T09:00:42.320543-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job curiosity_daily (active) #15 ###
+  history: completed (2026-11-23T09:00:43.234336-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job case_study_review (active) #16 ###
+  history: unclear (2026-11-23T09:30:40.511575-06:00  error: Script exited with code 1)
+  SKIP (not verifiable): no run history to judge; never guess
+### job memcheck (active) #17 ###
+  history: completed (2026-11-23T09:00:44.998626-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job learn_cycle (active) #18 ###
+  history: completed (2026-11-23T10:00:40.692064-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job video_labeller (active) #19 ###
+  history: completed (2026-11-23T09:00:43.353543-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job thermo_guard (active) #20 ###
+  history: completed (2026-11-23T23:58:06.028257-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job exam_second_run (active) #21 ###
+  history: completed (2026-11-23T10:01:05.507962-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job loop_watchdog (active) #22 ###
+  history: completed (2026-11-23T23:00:49.961759-06:00  ok)
+  SKIP (completed): last run ended ok, nothing to retry
+### job Online income research loop (active) #23 ###
+  agent-style, no script field: agent seed MISSING: /home/destiny/Obsidian/Destiny/Super_Agents/Online income research loop

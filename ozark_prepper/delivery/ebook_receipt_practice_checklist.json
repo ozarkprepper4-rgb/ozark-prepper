@@ -1,0 +1,14 @@
+{
+  "ordered_title": "Ozark_Prepper_Emergency_Checklist_practice_test.pdf",
+  "delivered_filename": "ozark_prepper_emergency_checklist_practice_test.pdf",
+  "delivered_path": "/home/destiny/Obsidian/Destiny/ozark_prepper/delivery/ebooks/ozark_prepper_emergency_checklist_practice_test.pdf",
+  "size_bytes": 1671,
+  "ordered_sha256": "eb367fbddff0130e57119aef1fd6896de46425aaf738a2950b95a59d6da73e36",
+  "delivered_sha256": "eb367fbddff0130e57119aef1fd6896de46425aaf738a2950b95a59d6da73e36",
+  "match": true,
+  "test_mode": true,
+  "price_usd": 7.00,
+  "currency": "USD",
+  "timestamp": "2026-11-22T23:32:00Z",
+  "payout_rail": "Stripe/PayPal test mode (Payhip Free Forever 5% + Stripe 2.9% + $0.30; no real funds moved)"
+}

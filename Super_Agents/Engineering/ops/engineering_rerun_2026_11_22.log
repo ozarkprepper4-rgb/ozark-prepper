@@ -1,0 +1,112 @@
+==============================================================================
+AGENT STANDARD CHECK  |  Super_Agents audit
+Scan root: /home/destiny/Obsidian/Destiny/Super_Agents
+Report generated: read-only audit (no files touched).
+==============================================================================
+
+AGENT                            | SOUL   AGENTS SYS-PROMPT KNOWLEDGE LOGS   HUB   
+------------------------------------------------------------------------------------
+Accountant                       | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Accountant/logs
+App_Builder                      | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/App_Builder/ops/logs/app_builder-ops.log
+Aria                             | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Aria/ops/logs/aria-ops.log
+Attorney                         | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Attorney/logs
+Banking                          | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Banking/logs, /home/destiny/Obsidian/Destiny/Super_Agents/Banking/tools/logs/banking-2026-10-18.log
+Bridget                          | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Bridget/logs
+Build_App                        | -      -      -      -      -      -     
+Credit                           | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Credit/logs
+Cybersecurity                    | -      -      -      -      -      -     
+Cybersecurity_Super_Agent        | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Cybersecurity_Super_Agent/logs, /home/destiny/Obsidian/Destiny/Super_Agents/Cybersecurity_Super_Agent/ops/logs/cybersecurity-ops.log
+Destiny_Core                     | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Destiny_Core/Financial_Tracking/tracker_service.log, /home/destiny/Obsidian/Destiny/Super_Agents/Destiny_Core/ops/logs/destiny_core-ops.log
+Destiny_Welcome_In               | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Destiny_Welcome_In/logs
+Engineering                      | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Engineering/Ada/ops/logs/ada-ops.log, /home/destiny/Obsidian/Destiny/Super_Agents/Engineering/Athena/ops/logs/athena-ops.log, /home/destiny/Obsidian/Destiny/Super_Agents/Engineering/Vera/ops/logs/vera-ops.log, /home/destiny/Obsidian/Destiny/Super_Agents/Engineering/ops/engineering_rerun_2026_11_22.log, /home/destiny/Obsidian/Destiny/Super_Agents/Engineering/ops/logs/engineering-ops.log
+Financial_Agent                  | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Financial_Agent/ops/logs/financial-ops.log
+Finley                           | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Finley/ops/logs/finley-ops.log
+Goal_Mode                        | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Goal_Mode/logs
+Hazel                            | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Hazel/ops/logs/hazel-ops.log
+Infrastructure_Agent             | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Infrastructure_Agent/logs
+Interface_Agent                  | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Interface_Agent/ops/logs/interface_agent-ops.log
+Iris                             | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Iris/backups/iris_backup_20261104_1805/ops/logs/video-learning-ops.log, /home/destiny/Obsidian/Destiny/Super_Agents/Iris/ops/logs/video-learning-ops.log
+Jarvis_Video                     | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Jarvis_Video/logs
+Kokoro_Voice_Speak               | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Kokoro_Voice_Speak/logs
+Lark                             | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Lark/ops/logs/lark-ops.log
+MCP                              | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/MCP/logs
+Memory_Galaxy                    | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Memory_Galaxy/logs
+Mira                             | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Mira/ops/logs/mira-ops.log
+Muse                             | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Muse/logs
+Nicole                           | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Nicole/ops/logs/nicole-ops.log
+Nova                             | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Nova/ops/logs/nova-ops.log
+Oracle                           | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Oracle/logs
+PTY_Agent                        | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/PTY_Agent/ops/logs/PTY-ops.log
+Penny                            | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Penny/ops/logs/penny-ops.log
+Pepper                           | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Pepper/logs
+Piper                            | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Piper/ops/logs/piper-ops.log
+Research_Agent                   | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Research_Agent/ops/logs/research_agent-ops.log
+Search_OS_Workflow               | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Search_OS_Workflow/logs
+SmallAgents                      | -      -      -      -      -      YES   
+Software_Library                 | YES    -      -      -      YES    YES   
+      files: soul.md=soul.md | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Software_Library/agent_os/agent_os.log, /home/destiny/Obsidian/Destiny/Super_Agents/Software_Library/agent_os/self_run.log, /home/destiny/Obsidian/Destiny/Super_Agents/Software_Library/guardrail/guardrail.log, /home/destiny/Obsidian/Destiny/Super_Agents/Software_Library/logs, /home/destiny/Obsidian/Destiny/Super_Agents/Software_Library/nextgen_agent_loop/agent_loop.log, /home/destiny/Obsidian/Destiny/Super_Agents/Software_Library/nextgen_agent_loop/self_run.log, /home/destiny/Obsidian/Destiny/Super_Agents/Software_Library/video_eyes/run_goldie.log
+Studio                           | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Studio/logs, /home/destiny/Obsidian/Destiny/Super_Agents/Studio/ops/studio_test_2026_11_22.log
+Tax                              | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Tax/logs
+Template                         | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Template/ops/logs/template-ops.log
+Three_Brain_Architecture         | -      -      -      -      YES    YES   
+      files: logs=/home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/DL_Brain/deep_learning.log, /home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/Logs, /home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/ML_Brain/predictor.log, /home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/Scripts/loop_decision_digest.log, /home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/Scripts/maintenance_daily.log, /home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/logs, /home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/skills/Dev_Notes/advances.log, /home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/skills/Dev_Notes/market_loop.log, /home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/skills/Dev_Notes/money_loop.log, /home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/skills/Dev_Notes/self_improvement_loop.log, /home/destiny/Obsidian/Destiny/Super_Agents/Three_Brain_Architecture/skills/Dev_Notes/self_loop_daemon.log
+UI_3D_Agent                      | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/UI_3D_Agent/logs
+Update_Keeper                    | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Update_Keeper/logs
+Vault_Keeper                     | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Vault_Keeper/logs
+Victoria                         | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Victoria/Ebook_Author_Agent/logs/daily_job_Ebook_Author_Agent.log, /home/destiny/Obsidian/Destiny/Super_Agents/Victoria/Facebook_Agent/logs/daily_job_Facebook_Agent.log, /home/destiny/Obsidian/Destiny/Super_Agents/Victoria/Marketing_Agent/logs/daily_job_Marketing_Agent.log, /home/destiny/Obsidian/Destiny/Super_Agents/Victoria/Quality_Checker_Agent/logs/daily_job_Quality_Checker_Agent.log, /home/destiny/Obsidian/Destiny/Super_Agents/Victoria/YouTube_Agent/logs/daily_job_YouTube_Agent.log, /home/destiny/Obsidian/Destiny/Super_Agents/Victoria/logs
+Video_Agent                      | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Video_Agent/logs
+Vintage_Goose_Support            | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Vintage_Goose_Support/ops/logs/vintage_goose_support-ops.log
+Vision_Inference                 | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Vision_Inference/logs
+Website_Builder                  | YES    YES    YES    YES    YES    YES   
+      files: soul.md=soul.md | AGENTS.md=agents.md | system-prompt.md=system-prompt.md | knowledge/=knowledge | logs=/home/destiny/Obsidian/Destiny/Super_Agents/Website_Builder/ops/logs/website_builder-ops.log
+logs                             | -      -      -      -      -      -     
+ops                              | -      -      -      -      -      -     
+tool_output                      | -      -      -      -      -      -     
+------------------------------------------------------------------------------
+SUMMARY: 53 agent(s) scanned | soul=46 agents_md=45 system_prompt=45 knowledge=45 logs=47 hub=48
+HUB CHECK (wish #19): 0 real agent(s) missing a hub - all have hubs
+==============================================================================

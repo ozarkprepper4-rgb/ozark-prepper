@@ -1,0 +1,15 @@
+[
+  {"timestamp": "2026-11-22T23:32:10", "event": "video_cta", "result": "OK", "details": "faceless prep video (94.48s) CTA to Ozark Prepper checklist/paid ebook"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "landing_page", "result": "OK", "details": "exists=yes, form=present"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "signup", "result": "OK", "details": "email captured via /submit-email form (test mode)"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "checklist_receipt", "result": "OK", "details": "free checklist received: ozark_prepper_emergency_checklist_test.pdf 460 bytes"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "offer", "result": "OK", "details": "paid offer: The Home Backup Prep Checklist @ $7.00 (Payhip Free Forever)"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "simulated_payment", "result": "OK", "details": "practice checkout of $7.00 test transaction (checkout_simulated_practice_checklist.json)"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "practiced_delivery", "result": "OK (file produced)", "details": "practice test PDF produced: ozark_prepper_emergency_checklist_practice_test.pdf 1671 bytes"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "practiced_verified", "result": "OK", "details": "opened delivered file: header=PDF, size=1671, text=checklist present"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "practiced_matches_ordered", "result": "OK", "details": "sha256 ordered=delivered=eb367fbddf..."},
+  {"timestamp": "2026-11-22T23:32:10", "event": "practice_evidence_saved", "result": "OK", "details": "ordered_title=..., delivered_filename=ozark_prepper_emergency_checklist_practice_test.pdf"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "practice_receipt_path", "result": "OK", "details": "ebook_receipt_practice_checklist.json: match=true, test_mode=true"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "practice_checkout_route", "result": "OK", "details": "live checklist checkout link HTTP 200 (read-only)"},
+  {"timestamp": "2026-11-22T23:32:10", "event": "practice_measurement_events_once", "result": "OK", "details": "all 12 events recorded exactly once, duplicates={}"}
+]

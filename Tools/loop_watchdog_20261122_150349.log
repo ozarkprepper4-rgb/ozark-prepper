@@ -1,0 +1,17 @@
+### LOOP WATCHDOG 2026-11-22 15:03:49 ###
+### job paused (active) script=paused.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/paused.sh
+  FIX FAILED: no backup for paused
+  next run: 
+### job active (active) script=active.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/active.sh
+  FIX FAILED: no backup for active
+  next run: 
+### job paused (paused) script=paused.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/paused.sh
+  FIX FAILED: no backup for paused
+  next run: 
+### job active (paused) script=active.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/active.sh
+  FIX FAILED: no backup for active
+  next run: 

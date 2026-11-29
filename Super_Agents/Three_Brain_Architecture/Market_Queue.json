@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "id": "MKT-001",
+      "comparable": "prepper and off-grid YouTube channels",
+      "search": "prepper off-grid YouTube channel what makes them work 2026",
+      "look_for": "a clear promise, plain language, a real first step, and a reason to subscribe",
+      "draft": "Ozark Prepper/Book_2_Starting_Preps_On_A_Tight_Budget.md",
+      "lesson": "Open with a plain promise and a 3-step quick start the reader can do today with what they already own.",
+      "status": "blocked",
+      "what_changed": "draft not found: /home/destiny/Obsidian/Destiny/Ozark Prepper/Book_2_Starting_Preps_On_A_Tight_Budget.md"
+    },
+    {
+      "id": "MKT-002",
+      "comparable": "budget prepping books and guides",
+      "search": "budget prepping book what readers say works 2026",
+      "look_for": "concrete dollar figures, a checklist, and a free-first order of operations",
+      "draft": "Ozark Prepper/Book_2_Starting_Preps_On_A_Tight_Budget.md",
+      "lesson": "Add a 'you will need' list and a free-first order of operations so the reader knows exactly what to do first.",
+      "status": "blocked",
+      "what_changed": "draft not found: /home/destiny/Obsidian/Destiny/Ozark Prepper/Book_2_Starting_Preps_On_A_Tight_Budget.md"
+    },
+    {
+      "id": "MKT-003",
+      "comparable": "off-grid homesteading creators",
+      "search": "off-grid homesteading content what keeps viewers watching 2026",
+      "look_for": "specific numbers, real mistakes, and a before/after result",
+      "draft": "Ozark Prepper/Book_1_Simplest_Backup_Solar_Draft.md",
+      "lesson": "Add a real worked example with numbers (cost, parts, time) so the reader can copy it exactly.",
+      "status": "open"
+    },
+    {
+      "id": "MKT-004",
+      "comparable": "digital product sellers on Gumroad and Etsy",
+      "search": "digital product sales page what converts 2026",
+      "look_for": "a clear headline, a short benefit list, proof, and a simple buy button",
+      "draft": "Ozark Prepper/Emergency_Preparedness_Checklist.md",
+      "lesson": "Add a short 'what you get' benefit list and a one-line guarantee to the checklist page.",
+      "status": "open"
+    },
+    {
+      "id": "MKT-005",
+      "comparable": "survival and preparedness newsletters",
+      "search": "preparedness newsletter what keeps subscribers 2026",
+      "look_for": "one practical tip per issue and a plain, friendly voice",
+      "draft": "Ozark Prepper/Book_5_DIY_5_Gallon_Water_Filter.md",
+      "lesson": "Add a 'one thing to do this week' box at the end so the reader has a single next action.",
+      "status": "open"
+    }
+  ]
+}

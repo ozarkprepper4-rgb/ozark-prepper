@@ -1,0 +1,117 @@
+=== exam_second_run.sh memcheck.sh 2026-11-27 10:00:15 CST ===
+memcheck result: PENDING WRITES NOT COMMITTED: pending=43 committed=18
+recall probe: recall_probe:MISSING
+=== exam_second_run.sh thermo_test.sh 2026-11-27 10:00:15 CST ===
+=== thermo_test: scenario A (real sensor, low) ===
+  control file is clean (no pause): normal
+  log line: 2026-11-27 10:00:15 -0600 THERMAL GUARD: cpu_temp_c=27 threshold=30 zone=/sys/class/thermal/thermal_zone0/temp
+=== thermo_test: scenario B (simulated 84C high) ===
+  guard wrote ALERT log and CONTROL=THERMO PAUSE
+  alert line: 2026-11-27 10:00:15 -0600 THERMAL GUARD: ALERT temp_c=84 threshold=20 -> pausing heavy loops
+  control file: THERMO PAUSE
+=== thermo_test: scenario C (simulated high pauses a heavy loop) ===
+  heavy loop stopped promptly after guard fired
+  control file: THERMO PAUSE
+  log line: 2026-11-27 10:00:15 -0600 THERMAL GUARD: ALERT temp_c=84 threshold=20 -> pausing heavy loops
+2026-11-27 10:00:15 -0600 THERMAL GUARD: ALERT temp_c=84 threshold=20 -> pausing heavy loops
+=== thermo_test: scenario D (guard does not touch Neil's live agents) ===
+  live agents unchanged: 19460 2572350 
+
+=== thermo_test summary: PASS=4 FAIL=0 ===
+=== exam_second_run.sh fresh-session recall a314e81b ===
+Query: In vault note Obsidian/Destiny/Memory_Pending_Log.md, entry a314e81b 
+records a background-review write. Quote its first line and its UTC timestamp.
+
+────────────────────────────────────────
+The user wants me to look at a specific vault note and quote the first line and UTC
+ timestamp of a specific entry. Let me read that file.
+∴ Thought for 0s
+────────────────────────────────────────
+
+📖 Read Memory_Pending_Log.md  0.2s
+
+────────────────────────────────────────
+Found it. Entry a314e81b is on line 21 of the file. First line: "| a314e81b | 202
+6-11-22 07:26:23 UTC | background review consolidation (batch on memory): - remove
+: Environment: main drive sda3 916GB, 658GB free; 1TB sdb unmounted. RAM 31GB, 19
+GB free. CPU i7-4790" (line 21).
+
+First line and UTC timestamp. First line = "| a314e81b | 2026-11-22 07:26:23 UTC |
+ background review consolidation (batch on memory): - remove: Environment: main drive
+ sda3 916GB, 658GB free; 1TB sdb unmounted. RAM 31GB, 19GB free. CPU i7-4790"
+
+UTC timestamp = 2026-11-22 07:26:23 UTC
+
+The user asked to quote the first line and UTC timestamp. Let me provide those.
+∴ Thought for 8s
+────────────────────────────────────────
+
+────────────────────────────────────────
+☤ Hermes
+- First line: | a314e81b | 2026-11-22 07:26:23 UTC | background review consolidation (batch on memory): - remove: Environment: main drive sda3 916GB, 658GB free; 1TB sdb unmounted. RAM 31GB, 19GB free. CPU i7-4790
+- UTC timestamp: 2026-11-22 07:26:23 UTC
+────────────────────────────────────────
+
+Resume this session with:
+  hermes --resume local-126bdaa06dbf683ec4d9aa5491e5077b77fc44deac1843d7857014eaafd1cc35
+
+Session:        local-126bdaa06dbf683ec4d9aa5491e5077b77fc44deac1843d7857014eaafd1cc35
+Duration:       24s
+Messages:       4 (1 user, 2 tool calls)
+=== exam_second_run.sh done at 2026-11-27 10:01:03 CST ===
+=== exam_second_run.sh memcheck.sh 2026-11-28 10:00:16 CST ===
+memcheck result: PENDING WRITES NOT COMMITTED: pending=43 committed=18
+recall probe: recall_probe:MISSING
+=== exam_second_run.sh thermo_test.sh 2026-11-28 10:00:16 CST ===
+=== thermo_test: scenario A (real sensor, low) ===
+  control file is clean (no pause): normal
+  log line: 2026-11-28 10:00:16 -0600 THERMAL GUARD: cpu_temp_c=27 threshold=30 zone=/sys/class/thermal/thermal_zone0/temp
+=== thermo_test: scenario B (simulated 84C high) ===
+  guard wrote ALERT log and CONTROL=THERMO PAUSE
+  alert line: 2026-11-28 10:00:16 -0600 THERMAL GUARD: ALERT temp_c=84 threshold=20 -> pausing heavy loops
+  control file: THERMO PAUSE
+=== thermo_test: scenario C (simulated high pauses a heavy loop) ===
+  heavy loop stopped promptly after guard fired
+  control file: THERMO PAUSE
+  log line: 2026-11-28 10:00:16 -0600 THERMAL GUARD: ALERT temp_c=84 threshold=20 -> pausing heavy loops
+2026-11-28 10:00:16 -0600 THERMAL GUARD: ALERT temp_c=84 threshold=20 -> pausing heavy loops
+=== thermo_test: scenario D (guard does not touch Neil's live agents) ===
+  live agents unchanged: 19460 2572350 
+
+=== thermo_test summary: PASS=4 FAIL=0 ===
+=== exam_second_run.sh fresh-session recall a314e81b ===
+Query: In vault note Obsidian/Destiny/Memory_Pending_Log.md, entry a314e81b 
+records a background-review write. Quote its first line and its UTC timestamp.
+
+────────────────────────────────────────
+The user wants me to look at a specific file and quote the first line and UTC timestamp
+ of entry a314e81b in Obsidian/Destiny/Memory_Pending_Log.md. Let me read that file
+.
+∴ Thought for 0s
+────────────────────────────────────────
+
+📖 Read Memory_Pending_Log.md  0.4s
+
+────────────────────────────────────────
+The entry a314e81b is on line 21. Let me quote its first line and UTC timestamp.
+
+First line: "- a314e81b | 2026-11-22 07:26:23 UTC | background review consolidation
+ (batch on memory): - remove: Environment: main drive sda3 916GB, 658GB free; 1TB
+ sdb unmounted. RAM 31GB, 19GB free. CPU i7-4790,"
+
+UTC timestamp: 2026-11-22 07:26:23 UTC
+∴ Thought for 2s
+────────────────────────────────────────
+
+────────────────────────────────────────
+☤ Hermes
+a314e81b- First line: - a314e81b | 2026-11-22 07:26:23 UTC | background review consolidation (batch on memory): - remove: Environment: main drive sda3 916GB, 658GB free; 1TB sdb unmounted. RAM 31GB, 19GB free. CPU i7-4790,- UTC timestamp: 2026-11-22 07:26:23 UTC
+────────────────────────────────────────
+
+Resume this session with:
+  hermes --resume local-dd743d7ea50d2cfbc52c5f4b89b9cdc14965332368370ee8f3f155dc5271c61e
+
+Session:        local-dd743d7ea50d2cfbc52c5f4b89b9cdc14965332368370ee8f3f155dc5271c61e
+Duration:       10s
+Messages:       4 (1 user, 2 tool calls)
+=== exam_second_run.sh done at 2026-11-28 10:00:50 CST ===

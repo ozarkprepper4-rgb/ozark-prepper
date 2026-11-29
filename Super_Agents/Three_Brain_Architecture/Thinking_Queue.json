@@ -1,0 +1,2 @@
+{"id":"HERMES-UPDATE","task":"Check for Hermes updates and upgrades. Apply the safe ones yourself. Report what you update and confirm the system is current.","priority":"high","added":"Sat Nov 28 11:25:07 AM CST 2026"}
+{"id":"KALI-LOGIN","task":"Finish the Kali Linux login you can use yourself. Confirm you can open a terminal and run commands as the destiny user. Report when the login is working.","priority":"high","added":"Sat Nov 28 11:26:18 AM CST 2026"}

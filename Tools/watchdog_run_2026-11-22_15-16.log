@@ -1,0 +1,91 @@
+### LOOP WATCHDOG 2026-11-22 15:06:01 ###
+### job onboarding-continue (paused) script=onboarding-continue.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/onboarding-continue.sh
+  FIX FAILED: no backup for onboarding-continue
+  next run: 2026-11-02T22:17:14.374162-06:00
+  OVERDUE by 1702128 s -> one-shot run issued
+  one-shot rc=0:   Job is paused/disabled; resume it before running.
+### job lead-reply-watch (paused) script=lead-reply-watch.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/lead-reply-watch.sh
+  FIX FAILED: no backup for lead-reply-watch
+  next run: 2026-11-13T21:32:04.239430-06:00
+  OVERDUE by 754439 s -> one-shot run issued
+  one-shot rc=0:   Job is paused/disabled; resume it before running.
+### job Burn ban page daily refresh (paused) script=Burn ban page daily refresh.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/Burn ban page daily refresh.sh
+  FIX FAILED: no backup for Burn ban page daily refresh
+  next run: 2026-11-14T07:30:00-06:00
+### job ozark-whole-system-test (paused) script=ozark-whole-system-test.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/ozark-whole-system-test.sh
+  FIX FAILED: no backup for ozark-whole-system-test
+  next run: 2026-11-13T22:01:29.074418-06:00
+  OVERDUE by 752675 s -> one-shot run issued
+  one-shot rc=0:   Job is paused/disabled; resume it before running.
+### job tidy-scan-repeat (active) script=tidy-scan-repeat.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/tidy-scan-repeat.sh
+  FIX FAILED: no backup for tidy-scan-repeat
+  next run: 2026-11-22T16:18:48.377423-06:00
+### job victoria-daily-jobs (active) script=victoria-daily-jobs.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/victoria-daily-jobs.sh
+  FIX FAILED: no backup for victoria-daily-jobs
+  next run: 2026-11-23T08:00:00-06:00
+### job First-sale watcher (Stripe -> Revenue Ledger) (active) script=First-sale watcher (Stripe -> Revenue Ledger).sh ###
+  script MISSING: /home/destiny/.hermes/scripts/First-sale watcher (Stripe -> Revenue Ledger).sh
+  FIX FAILED: no backup for First-sale watcher (Stripe -> Revenue Ledger)
+  next run: 2026-11-23T08:00:00-06:00
+### job readiness-check-daily (active) script=readiness-check-daily.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/readiness-check-daily.sh
+  FIX FAILED: no backup for readiness-check-daily
+  next run: 2026-11-23T08:00:00-06:00
+### job e2e-verification-daily (active) script=e2e-verification-daily.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/e2e-verification-daily.sh
+  FIX FAILED: no backup for e2e-verification-daily
+  next run: 2026-11-23T09:00:00-06:00
+### job ozark-trend-scouter (active) script=ozark-trend-scouter.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/ozark-trend-scouter.sh
+  FIX FAILED: no backup for ozark-trend-scouter
+  next run: 2026-11-23T08:00:00-06:00
+### job destiny-work-decision-loop (active) script=destiny-work-decision-loop.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/destiny-work-decision-loop.sh
+  FIX FAILED: no backup for destiny-work-decision-loop
+  next run: 2026-11-22T17:00:00-06:00
+### job ozark-maintenance-daily (active) script=ozark-maintenance-daily.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/ozark-maintenance-daily.sh
+  FIX FAILED: no backup for ozark-maintenance-daily
+  next run: 2026-11-23T09:00:00-06:00
+### job ozark-maintenance-weekly (active) script=ozark-maintenance-weekly.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/ozark-maintenance-weekly.sh
+  FIX FAILED: no backup for ozark-maintenance-weekly
+  next run: 2026-11-23T09:00:00-06:00
+### job forecast_daily (active) script=forecast_daily.sh ###
+  script present: /home/destiny/.hermes/scripts/forecast_daily.sh
+  next run: 2026-11-23T09:00:00-06:00
+### job curiosity_daily (active) script=curiosity_daily.sh ###
+  script present: /home/destiny/.hermes/scripts/curiosity_daily.sh
+  next run: 2026-11-23T09:00:00-06:00
+### job case_study_review (active) script=case_study_review.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/case_study_review.sh
+  FIX FAILED: no backup for case_study_review
+  next run: 2026-11-23T09:30:00-06:00
+### job memcheck (active) script=memcheck.sh ###
+  script present: /home/destiny/.hermes/scripts/memcheck.sh
+  next run: 2026-11-23T09:00:00-06:00
+### job learn_cycle (active) script=learn_cycle.sh ###
+  script present: /home/destiny/.hermes/scripts/learn_cycle.sh
+  next run: 2026-11-23T10:00:00-06:00
+### job video_labeller (active) script=video_labeller.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/video_labeller.sh
+  FIX FAILED: no backup for video_labeller
+  next run: 2026-11-23T09:00:00-06:00
+### job thermo_guard (active) script=thermo_guard.sh ###
+  script present: /home/destiny/.hermes/scripts/thermo_guard.sh
+  next run: 2026-11-22T15:10:40.448870-06:00
+### job exam_second_run (active) script=exam_second_run.sh ###
+  script present: /home/destiny/.hermes/scripts/exam_second_run.sh
+  next run: 2026-11-23T10:00:00-06:00
+### job loop_watchdog (active) script=loop_watchdog.sh ###
+  script MISSING: /home/destiny/.hermes/scripts/loop_watchdog.sh
+  FIX FAILED: no backup for loop_watchdog
+  next run: 2026-11-22T16:00:00-06:00
+
+watchdog log: /home/destiny/Obsidian/Destiny/Tools/loop_watchdog_20261122_150601.log

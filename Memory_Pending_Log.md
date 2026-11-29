@@ -1,0 +1,21 @@
+
+## 2026-11-21 flush
+- 24457dac | 2026-11-15 22:03 | background review consolidation (batch on memory): - remove: Key mapping: handoff Start-Here paths symlink into Recovery/Host-Hermes/. Real files (SOUL.md, Neil_Wilcox_Profile.md, Neil_Rules.md, NEIL_
+- 288e48b1 | 2026-11-08 23:55 | background review consolidation (remove on memory): - remove: Agent ecosystem (Obsidian/Destiny/Super_Agents): Lark, Penny, Michelle/Research_Agent, Daisy/Website_Builder, Nora/App_Builder, Nicole (he
+- 2ab77f59 | 2026-11-14 21:56 | background review consolidation (batch on memory): - patch span 'Agents (48 configured): Lark, Penny, Michelle, Daisy, Nora, Nicole, Iris, Cybersecurity (8), PTY, Financial, Engineering (Athena/Ada/Ve
+- 2f6362fb | 2026-11-14 03:40 | background review consolidation (batch on memory): - patch span 'Memory limits: memory_char_limit 2200 / user_char_limit 1375. Services: destiny-board/bridge/builder/chat/frontdesk/home/self-loop/vms/
+- 303c0bc5 | 2026-11-05 02:05 | background review consolidation (batch on memory): - remove: Environment: main drive sda3 916GB, 658GB free; 1TB sdb unmounted. RAM 31GB, 19GB available. CPU i7-4790 @3.6GHz (2014, 4 physical cores, 8
+- 4a31cb1b | 2026-11-05 02:05 | background review consolidation (batch on memory): - remove: Environment: main drive sda3 916GB, 658GB free; 1TB sdb unmounted. RAM 31GB, 19GB available. CPU i7-4790 @3.6GHz (2014, 4 physical cores, 8
+- 69f04e64 | 2026-11-08 23:58 | background review consolidation (remove on memory): - remove: Environment: main drive sda3 916GB, 658GB free; 1TB sdb unmounted. RAM 31GB, 19GB available. CPU i7-4790 @3.6GHz (2014, 4 physical cores,
+- 85f9cedc | 2026-11-08 23:57 | background review consolidation (batch on memory): - remove: Environment: main drive sda3 916GB, 658GB free; 1TB sdb unmounted. RAM 31GB, 19GB available. CPU i7-4790 @3.6GHz (2014, 4 physical cores, 8
+- 87c71be8 | 2026-11-15 14:27 | background review consolidation (batch on memory): - patch span 'Key mapping: handoff Start-Here paths symlink into Recovery/Host-Hermes/. Real files (SOUL.md, Neil_Wilcox_Profile.md, Neil_Rules.md, N
+- a0a53d8e | 2026-11-14 03:39 | background review consolidation (batch on memory): - patch span 'Memory limits: memory_char_limit 2200 / user_char_limit 1375. Services: destiny-board/bridge/builder/chat/frontdesk/home/self-loop/vms/
+- a122cc3a | 2026-11-15 14:27 | background review consolidation (batch on user): - patch span 'Communication: short, plain, warm, no jargon; talk TO him not about him.' -> 'Communication: short, plain, warm, no jargon; talk TO him n
+- b1a83498 | 2026-11-14 03:39 | background review consolidation (patch on memory): - patch span 'Memory limits: memory_char_limit 2200 / user_char_limit 1375. Services: destiny-board/bridge/builder/chat/frontdesk/home/self-loop/vms/
+- bb4adf37 | 2026-11-14 03:39 | background review consolidation (batch on memory): - patch span 'Memory limits: memory_char_limit 2200 / user_char_limit 1375. Services: destiny-board/bridge/builder/chat/frontdesk/home/self-loop/vms/
+- ca6ae222 | 2026-11-14 03:39 | background review consolidation (patch on memory): - patch span 'Memory limits: memory_char_limit 2200 / user_char_limit 1375.' -> 'Memory limits: 2200/1375 chars.' (rest of the entry is kept)
+- e3b89ff8 | 2026-11-08 23:55 | background review consolidation (remove on memory): - remove: Key mapping: handoff Start-Here paths are symlinks into Recovery/Host-Hermes/. Actual files: SOUL.md, Neil_Wilcox_Profile.md (Identity_Bac
+- e5059093 | 2026-11-05 02:04 | background review consolidation (batch on memory): - remove: User profile: Neil Wilcox, 55, Ozark Prepper owner/director, absolute exec authority. Health: 2026 stroke + heart attack, two stents, sever
+- eb4ed8eb | 2026-11-14 13:55 | background review consolidation (batch on memory): - patch span 'Agents (48 configured): Lark, Penny, Michelle, Daisy, Nora, Nicole, Iris, Cybersecurity (8), PTY, Financial, Engineering (Athena/Ada/Ve
+
+- a314e81b | 2026-11-22 07:26:23 UTC | background review consolidation (batch on memory): - remove: Environment: main drive sda3 916GB, 658GB free; 1TB sdb unmounted. RAM 31GB, 19GB free. CPU i7-4790
