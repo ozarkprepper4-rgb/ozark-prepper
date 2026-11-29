@@ -1,0 +1,11 @@
+Reopen storefront and activate 7 ebook checkout links on Stripe
+
+- Reactivated the seven Ozark Prepper ebook payment links on Stripe
+  (live secret key retrieved from the offdrive vault).
+- All seven links created as active mode=payment checkout sessions.
+- Prices verified via Stripe API: each link's price matches the product price
+  (4.99 / 9.99 / 9.99 / 14.99 / 14.99 / 36.99 / 4.99).
+- index.html rewritten as a live storefront (previously Closed/retired).
+- payment_links.json updated to new active links.
+
+Push to origin main.

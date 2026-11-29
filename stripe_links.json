@@ -1,0 +1,17 @@
+{
+  "water_filter": {
+    "name": "DIY 5-Gallon Water Filter Field Manual",
+    "price_cents": 499,
+    "url": "https://buy.stripe.com/3cIeVd63Xgtn75LbDjeUU0K"
+  },
+  "preserve_eggs": {
+    "name": "How to Preserve Eggs for a Year Without Refrigeration",
+    "price_cents": 499,
+    "url": "https://buy.stripe.com/dRm7sL63X1yt1Lr9vbeUU0I"
+  },
+  "bundle": {
+    "name": "Ultimate Ozark Prepper Field Manual Bundle",
+    "price_cents": 799,
+    "url": "https://buy.stripe.com/14A8wP3VP2Cx9dT6iZeUU0L"
+  }
+}
