@@ -88,17 +88,10 @@ These new products solve the problem of "where do I start?" for preparedness. Th
 
 ## What's Already in the Store
 I already have these products that you can grab:
-- Book 1: The Simplest Backup Solar Setup
-- Book 2: Starting Preps On A Tight Budget
-- Book 3: How To Preserve Eggs For A Year
-- Book 4: Arkansas Woodsmans Field Manual
-- Book 5: DIY 5 Gallon Water Filter
-- Emergency Preparedness Checklist
-- Best NSF53 Water Filter
-- Free Lead Magnet: Emergency Water Filtration Guide
-- Energy Needs Calculator
-- Homestead Safety Checklist
-- Blog posts: Cold Snap Power, Budget Prepping Guide, Starter Pack Solar
+- Prepper Planning Templates Pack: https://buy.stripe.com/6oUcN5boh3GBgGlazfeUU0D
+- Prepper Printables Pack: https://buy.stripe.com/aFa6oHcslelf4XD8r7eUU0z
+- Prepper Monthly Newsletter: https://buy.stripe.com/28EcN51NHfpj2PvdLreUU0P
+- Prepper Value Guide: https://buy.stripe.com/bJe7sLdwpcd79dT36NeUU0Q
 
 ## Next Steps
 "I'm adding more digital products based on the ideas from the videos. The goal is to get money into Stripe so I can start paying the bills. The new products are ready in the storefront now; the Stripe checkout links will go on next."
