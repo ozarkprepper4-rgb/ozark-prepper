@@ -1,203 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ozark Prepper — Storefront Open (Ebook Checkout)</title>
-<style>
-  :root{
-    --green:#2e5339; --green2:#3d6a47; --ink:#222; --muted:#555; --bg:#f5f2ea; --card:#fff; --line:#ddd; --buy:#1f6f43;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Segoe UI',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-  header{background:var(--green);color:#fff;padding:22px 20px;text-align:center}
-  header h1{margin:0;font-size:1.6rem}
-  header p{margin:4px 0 0;color:#cfe3d4}
-  .wrap{max-width:860px;margin:0 auto;padding:24px 16px}
-  h2{color:var(--green2);border-bottom:2px solid var(--green);padding-bottom:6px;margin:28px 0 14px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
-  .book{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
-  .book .name{font-weight:600;margin-bottom:4px}
-  .book .price{font-weight:700;color:var(--green2);font-size:.95rem;margin-bottom:10px}
-  .buy{display:inline-block;background:var(--buy);color:#fff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600}
-  .buy:hover{background:#165533}
-  .badge{display:inline-block;background:var(--green);color:#fff;font-size:.78rem;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.5px}
-  .note{color:var(--muted);font-size:.92rem;margin-top:18px}
-  .end{padding:40px 0;text-align:center;color:var(--muted);font-size:.9rem}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ozark Prepper - Books &amp; Guides</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f8f9fa;
+    }
+    header {
+      background: #1a1a2e;
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.1rem; opacity: 0.9; }
+    main { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+    section { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 1.5rem; }
+    h2 { color: #1a1a2e; border-bottom: 2px solid #e94560; padding-bottom: 0.5rem; margin-bottom: 1rem; }
+    .book {
+      border: 1px solid #e0e0e0;
+      border-radius: 6px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+    .book h3 { color: #1a1a2e; margin-bottom: 0.5rem; }
+    .book .price { color: #e94560; font-size: 1.2rem; font-weight: bold; }
+    .book .stripe-link {
+      display: inline-block;
+      background: #1a1a2e;
+      color: #fff;
+      padding: 0.75rem 1.5rem;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-top: 0.5rem;
+      transition: background 0.2s;
+    }
+    .book .stripe-link:hover { background: #e94560; }
+    .book .file-note { font-size: 0.85rem; color: #666; margin-top: 0.5rem; }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #666;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
-<header>
-  <h1>Ozark Prepper — Storefront Open</h1>
-  <p>Ebooks for sale. All 5 guides, delivered as PDF and EPUB after a single click.</p>
-</header>
-<div class="card" style="margin:20px 0;">
-  <h2>Free Energy Calculator — size your own backup solar system in 5 minutes</h2>
-  <p>No sign-up, no paywall. Add what you would run during an outage and it tells you the right panel, battery, and inverter size.</p>
-  <p><a class="btn" href="content/calculator_energy_needs.html">Try the free calculator →</a></p>
-</div>
-<div class="wrap">
-  <div class="grid">
-    <div class="book">
-      <div class="name">The Simplest Backup Solar Setup for Beginners</div>
-      <div class="price">$4.99</div>
-      <a class="buy" href="https://buy.stripe.com/aFa6oHcslelf4XD8r7eUU0z">Buy — $4.99</a>
-    </div>
-    <div class="book">
-      <div class="name">Starting Preps on a Tight Budget</div>
-      <div class="price">$9.99</div>
-      <a class="buy" href="https://buy.stripe.com/eVqaEX1NH7WReyd9vbeUU0A">Buy — $9.99</a>
-    </div>
-    <div class="book">
-      <div class="name">How to Preserve Eggs for a Year Without Refrigeration</div>
-      <div class="price">$9.99</div>
-      <a class="buy" href="https://buy.stripe.com/fZuaEX2RLa4Z75LePveUU0B">Buy — $9.99</a>
-    </div>
-    <div class="book">
-      <div class="name">Arkansas Woodsmans Field Manual</div>
-      <div class="price">$14.99</div>
-      <a class="buy" href="https://buy.stripe.com/cNi14nfEx4KFfChePveUU0C">Buy — $14.99</a>
-    </div>
-    <div class="book">
-      <div class="name">DIY 5-Gallon Water Filter</div>
-      <div class="price">$14.99</div>
-      <a class="buy" href="https://buy.stripe.com/6oUcN5boh3GBgGlazfeUU0D">Buy — $14.99</a>
-    </div>
-    <div class="book">
-      <div class="name">Ozark Prepper Bundle — All 5 Ebooks</div>
-      <div class="price">$36.99</div>
-      <a class="buy" href="https://buy.stripe.com/14A5kD63Xb93gGlgXDeUU0E">Buy — $36.99</a>
-    </div>
-    <div class="book">
-      <div class="name">Ozark Prepper Emergency Checklist (printable)</div>
-      <div class="price">$4.99</div>
-      <a class="buy" href="https://buy.stripe.com/eVq00j3VPdhbfChgXDeUU0F">Buy — $4.99</a>
-    </div>
-  </div>
-  <p class="note">Prices in USD and shown before you pay. Payments are processed by Stripe — we never see or store your card number. Ebooks arrive by email within minutes. If a file does not open for you, a full refund is available within 14 days.</p>
-  <section id="books">
-    <div class="container">
-      <div class="card">
-        <h2>The Ozark Prepper Library — 5 Books</h2>
-        <p>All 5 books are free to read here. You can also buy an ebook version (real payment link) — a portion supports this project.</p>
-        <div class="book-item">
-          <h3>1. The Simplest Backup Solar Setup for Beginners</h3>
-          <p>Learn how to build a backup solar system that keeps your lights on when the grid goes down.</p>
-          <div class="price">$4.99</div>
-          <a class="btn" href="https://buy.stripe.com/fZu7sL0JDelf89PcHneUU0b">Buy Now (Stripe)</a>
-        </div>
-        <div class="book-item">
-          <h3>2. Starting Preps on a Tight Budget</h3>
-          <p>50+ budget-friendly survival tips to build your emergency kit for under $100.</p>
-          <div class="price">$9.99</div>
-          <a class="btn" href="https://buy.stripe.com/cNibJ1akdelfahXazfeUU0c">Buy Now (Stripe)</a>
-        </div>
-        <div class="book-item">
-          <h3>3. Preserve Eggs for a Year</h3>
-          <p>Keep eggs fresh for a year without refrigeration — two safe, tested methods.</p>
-          <div class="price">$9.99</div>
-          <a class="btn" href="https://buy.stripe.com/6oU5kD63Xcd72Pv5eVeUU0d">Buy Now (Stripe)</a>
-        </div>
-        <div class="book-item">
-          <h3>4. Arkansas Woodsmans Field Manual</h3>
-          <p>Shelter, fire, foraging, water treatment, and first aid for modern life.</p>
-          <div class="price">$14.99</div>
-          <a class="btn" href="https://buy.stripe.com/aFa9AT8c50up89P6iZeUU0e">Buy Now (Stripe)</a>
-        </div>
-        <div class="book-item">
-          <h3>5. DIY 5-Gallon Water Filter</h3>
-          <p>A functional water filter you can build in an afternoon from hardware-store parts.</p>
-          <div class="price">$14.99</div>
-          <a class="btn" href="https://buy.stripe.com/4gM28rdwp3GB89P7n3eUU0f">Buy Now (Stripe)</a>
-        </div>
-        <div class="book-item">
-          <h3>Bundle — All 5 Books</h3>
-          <p>All five ebooks together — save 33% off the $54.95 individual total.</p>
-          <div class="price">$36.99</div>
-          <a class="btn" href="https://buy.stripe.com/eVq9ATakdelfbm15eVeUU0g">Get the Bundle (Stripe)</a>
-        </div>
-        <div class="book-item">
-          <h3>Ozark Prepper Emergency Checklist</h3>
-          <p>A printable quick-reference: what to do before, during, and after a power outage. $4.99.</p>
-          <div class="price">$4.99</div>
-          <a class="btn" href="https://buy.stripe.com/bJe28r9g93GBfCh4aReUU0u">Buy Now (Stripe)</a>
-        </div>
+  <header>
+    <h1>Ozark Prepper</h1>
+    <p>Books &amp; Guides for Self-Sufficient Living</p>
+  </header>
+  <main>
+    <section>
+      <h2>Available Books</h2>
+      <div class="book">
+        <h3>Simplest Backup Solar Setup for Beginners</h3>
+        <p class="price">$4.99</p>
+        <a href="https://buy.stripe.com/aFa6oHcslelf4XD8r7eUU0z" class="stripe-link">Buy Now (Stripe)</a>
+        <p class="file-note">Source: ebook_the_simplest_backup_solar_setup_for_beginners.md</p>
       </div>
-    </div>
-  </section>
-  <section id="what">
-    <div class="container">
-      <div class="card">
-        <h2>What this machine runs — and what it cannot</h2>
-        <p>If you are buying a website, an app, or an AI agent built here, this is the honest spec.</p>
-        <ul>
-          <li><strong>Machine:</strong> Dell OptiPlex 7020, Intel i7-4790 CPU @ 3.60GHz (4 cores / 8 threads), 31 GB RAM, 2 × 931 GB drives (one SSD, one HDD).</li>
-          <li><strong>Floor:</strong> this machine runs, and it is slow. You will feel the wait.</li>
-          <li><strong>What it can do today:</strong> honest, plain-English websites; real ebook and guide sales (working Stripe checkout); local AI customer-support agents (small, local models); affiliate marketing pages.</li>
-          <li><strong>What it cannot do alone:</strong> multi-GB local model runs, heavy 3D, or large training. A faster machine — 12 GB GPU or better for local models, a faster network — is where those really shine.</li>
-          <li><strong>Paid cloud models:</strong> a choice, not a requirement. Build with what this machine allows, and only buy what earns its keep.</li>
-          <li><strong>Hours, not days:</strong> everything here is built to run and improve on its own, even if it is slow.</li>
-        </ul>
-        <p>For a local agent you can install yourself, all files are emailed to you — a soul file, a memory file, and the job. Nothing auto-installs.</p>
+      <div class="book">
+        <h3>Starting Preps on a Tight Budget</h3>
+        <p class="price">$9.99</p>
+        <a href="https://buy.stripe.com/eVqaEX1NH7WReyd9vbeUU0A" class="stripe-link">Buy Now (Stripe)</a>
+        <p class="file-note">Source: ebook_starting_preps_on_a_tight_budget.md</p>
       </div>
-    </div>
-  </section>
-  <section id="build">
-    <div class="container">
-      <div class="card">
-        <h2>What I can build for you</h2>
-        <p>Websites, apps, and your own AI agents. Learn what you need, then build that. It plugs in and grows.</p>
-        <div class="book-item">
-          <h3>Websites — $750</h3>
-          <p>A fast, honest, mobile-ready website for a shop or project, built to run and improve on this machine.</p>
-          <div class="price">$750</div>
-          <a class="btn" href="mailto:ozarkprepper4@gmail.com">Start your website →</a>
-        </div>
-        <div class="book-item">
-          <h3>Local AI agent — BookWizard</h3>
-          <p>A plain-English customer-support assistant you install on your own machine. All files emailed: a soul file, a memory file, and the job. Nothing auto-installs.</p>
-          <div class="price">$199</div>
-          <a class="btn" href="mailto:ozarkprepper4@gmail.com">Get BookWizard →</a>
-        </div>
-        <div class="book-item">
-          <h3>Affiliate marketing pages</h3>
-          <p>Honest, clearly-labelled affiliate marketing pages that earn without requiring you to buy anything first.</p>
-          <div class="price">From $150</div>
-          <a class="btn" href="mailto:ozarkprepper4@gmail.com">See your marketing pages →</a>
-        </div>
-        <div class="note">
-          <h2>How we reply</h2>
-          <p>Every question is read by a person — not an automated agent, and there is no auto-reply. You will hear back within 24 hours. If you don't hear back within 24 hours, please reply again; the earlier note may have been missed.</p>
-        </div>
+      <div class="book">
+        <h3>Preserve Eggs for a Year</h3>
+        <p class="price">$9.99</p>
+        <a href="https://buy.stripe.com/fZuaEX2RLa4Z75LePveUU0B" class="stripe-link">Buy Now (Stripe)</a>
+        <p class="file-note">Source: ebook_how_to_preserve_eggs_for_a_year_without_refrigeration.md</p>
       </div>
-    </div>
-  </section>
-  <section id="travel">
-    <div class="container">
-      <div class="card">
-        <h2>Travel Guide</h2>
-        <p>A free, honest travel guide. No money to start — just value and clear links.</p>
-        <a class="btn travel-link-new" href="https://ozarkprepper4-rgb.github.io/ozark-prepper/travel/">Go to Travel Site →</a>
+      <div class="book">
+        <h3>Arkansas Woodsman Field Manual</h3>
+        <p class="price">$14.99</p>
+        <a href="https://buy.stripe.com/cNi14nfEx4KFfChePveUU0C" class="stripe-link">Buy Now (Stripe)</a>
+        <p class="file-note">Source: ebook_the_arkansas_woodsmans_field_manual.md</p>
       </div>
-    </div>
-  </section>
-  <section id="buy">
-    <div class="container">
-      <div class="card">
-        <h2>Buy the Books</h2>
-        <div class="affiliate-note">
-          <strong>Payment and delivery:</strong>
-          <p>Click a book's "Buy Now" to pay securely on Stripe. Your ebook is emailed to you automatically (PDF and EPUB) after checkout — it works in Apple Books, Google Play Books, Kindle and Kobo. Full refund within 14 days if it doesn't work for you.</p>
-          <p><strong>Where the money goes:</strong> Book sales keep this site free and fund new guides.</p>
-        </div>
-        <a class="btn" href="#books">Back to Books</a>
+      <div class="book">
+        <h3>DIY 5-Gallon Water Filter</h3>
+        <p class="price">$14.99</p>
+        <a href="https://buy.stripe.com/6oUcN5boh3GBgGlazfeUU0D" class="stripe-link">Buy Now (Stripe)</a>
+        <p class="file-note">Source: ebook_diy_5-gallon_water_filter.md</p>
       </div>
-    </div>
-  </section>
-</div>
-<footer>
-  <p>&copy; 2026 Ozark Prepper. A free, honest preparedness resource.</p>
-  <p><a href="refund.html">Refund Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="mailto:ozarkprepper4@gmail.com">Contact: ozarkprepper4@gmail.com</a></p>
-</footer>
+    </section>
+    <section>
+      <h2>What is Ozark Prepper?</h2>
+      <p>This is the official store for Ozark Prepper books and guides. Each book is a digital download available through Stripe.</p>
+    </section>
+  </main>
+  <footer>
+    <p>Ozark Prepper &mdash; Books &amp; Guides for Self-Sufficient Living</p>
+  </footer>
 </body>
 </html>

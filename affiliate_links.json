@@ -1,0 +1,36 @@
+{
+  "signature_solar": {
+    "partner_portal_url": "https://signaturesolar.com/partners-affiliates/",
+    "tracking_id": "placeholder_ozark_prepper",
+    "products": {
+      "eg4_18kpv_inverter": {
+        "name": "EG4 18kPV All-in-One Hybrid Inverter",
+        "description": "The gold standard for residential off-grid or grid-tie battery backups. 18,000W max surge power, split-phase, zero-transfer time.",
+        "retail_price_est": "$4,600",
+        "default_url": "https://signaturesolar.com/eg4-18kpv-all-in-one-hybrid-inverter/",
+        "affiliate_url": "https://signaturesolar.com/eg4-18kpv-all-in-one-hybrid-inverter/?ref=placeholder_ozark_prepper"
+      },
+      "eg4_lifepower4_battery": {
+        "name": "EG4 LifePower4 Lithium Battery 48V 100AH",
+        "description": "Premium LiFePO4 cells with integrated BMS. Scalable up to 16 packs in parallel for unmatched off-grid storage capacity.",
+        "retail_price_est": "$1,250",
+        "default_url": "https://signaturesolar.com/eg4-lifepower4-lithium-battery-48v-100ah/",
+        "affiliate_url": "https://signaturesolar.com/eg4-lifepower4-lithium-battery-48v-100ah/?ref=placeholder_ozark_prepper"
+      },
+      "complete_6kw_solar_kit": {
+        "name": "Complete Off-Grid 6kW Solar Kit",
+        "description": "Includes 6000W solar panels, EG4 6500EX inverters, EG4 batteries, breakers, and wiring. The ultimate off-grid starter kit.",
+        "retail_price_est": "$6,800",
+        "default_url": "https://signaturesolar.com/complete-off-grid-solar-kits/",
+        "affiliate_url": "https://signaturesolar.com/complete-off-grid-solar-kits/?ref=placeholder_ozark_prepper"
+      },
+      "portable_solar_panels": {
+        "name": "EG4 200W Portable Folding Solar Panel",
+        "description": "Perfect for bug-out bags, RVs, and emergency power generation. High-efficiency monocrystalline solar cells.",
+        "retail_price_est": "$299",
+        "default_url": "https://signaturesolar.com/portable-folding-solar-panels/",
+        "affiliate_url": "https://signaturesolar.com/portable-folding-solar-panels/?ref=placeholder_ozark_prepper"
+      }
+    }
+  }
+}
