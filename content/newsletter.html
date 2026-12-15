@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Newsletter - Ozark Prepper</title>
+<meta name="description" content="One short email a month with practical water and prepping tips. Free 72-hour emergency checklist when you sign up.">
+<style>
+  :root { --bg:#f5f3ef; --card:#ffffff; --accent:#2e6b34; --text:#2b2b2b; --muted:#6b6b6b; --border:#e3e0da; }
+  * { box-sizing: border-box; margin:0; padding:0; }
+  body { font-family: Georgia, serif; background: var(--bg); color: var(--text); line-height:1.6; padding:24px; }
+  header { text-align:center; padding:20px 0 10px; }
+  header h1 { color: var(--accent); font-size:1.9em; margin-bottom:4px; }
+  header p { color: var(--muted); margin-top:4px; }
+  .container { max-width:700px; margin:0 auto; }
+  .card { background: var(--card); border:1px solid var(--border); border-radius:10px; padding:24px; margin:18px 0; }
+  h2 { color: var(--accent); margin:0 0 12px; font-size:1.35em; }
+  label { display:block; font-weight:bold; margin:14px 0 4px; }
+  input[type=email], input[type=text] { width:100%; padding:12px; font-size:1rem; border:1px solid var(--border); border-radius:6px; font-family:inherit; }
+  input[type=email]:focus, input[type=text]:focus { outline:2px solid var(--accent); border-color:var(--accent); }
+  button { margin-top:18px; width:100%; padding:14px; font-size:1.05rem; font-weight:bold; color:#fff; background:var(--accent); border:none; border-radius:6px; cursor:pointer; font-family:inherit; }
+  button:hover { background:#245428; }
+  .tiny { font-size:.85rem; color:var(--muted); margin-top:14px; }
+  .note { background:#eaf3ec; border-left:4px solid var(--accent); padding:14px 16px; margin:16px 0; font-size:.95rem; }
+  .magnet { text-align:center; }
+  .magnet a { display:inline-block; margin-top:10px; padding:12px 22px; background:#2e5339; color:#fff; text-decoration:none; border-radius:6px; font-weight:bold; }
+  footer { text-align:center; color:var(--muted); font-size:.9rem; padding:24px 0 8px; }
+  .success { background:#eaf3ec; border:1px solid #bcd8c0; border-radius:8px; padding:16px; margin-top:16px; display:none; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Ozark Prepper Free Newsletter</h1>
+  <p>One short email a month with practical water and prepping tips.</p>
+</header>
+<div class="container">
+
+  <div class="card">
+    <h2>Get the free 72-hour emergency checklist</h2>
+    <p class="magnet">
+      A one-page printable checklist: water, food, light, health, and a family plan.
+      <a href="72-hour-checklist.pdf" download>Download the free checklist (PDF)</a>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Sign up for the newsletter</h2>
+    <p>Join the list and I'll send one short email a month with practical tips. No pressure, no spam.</p>
+    <form id="signup" action="https://formsubmit.co/ozarkprepper4@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New newsletter signup - Ozark Prepper">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://ozarkprepper4-rgb.github.io/ozark-prepper/content/newsletter-thank-you.html">
+
+      <label for="name">Your name (optional)</label>
+      <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name">
+
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email">
+
+      <button type="submit">Sign me up</button>
+    </form>
+
+    <div class="success" id="success">Thanks! Check your inbox to confirm, then you're on the list.</div>
+
+    <p class="tiny">Your address is used only for this newsletter and is never sold. You can unsubscribe from any email.</p>
+  </div>
+
+</div>
+<footer>
+  <p>Ozark Prepper - free, honest guides. Part of the Ozark Prepper library.</p>
+</footer>
+
+<script>
+// FormSubmit shows its own confirmation page and emails the address a
+// confirmation link on the FIRST submission. That is a security check we
+// must not bypass. This script is intentionally minimal: it does not fake
+// a success. If the form posts, the browser leaves this page to FormSubmit.
+document.getElementById('signup').addEventListener('submit', function (e) {
+  var email = document.getElementById('email').value;
+  if (!email || email.indexOf('@') < 1) {
+    e.preventDefault();
+    alert('Please enter a valid email address.');
+    return;
+  }
+  // Let the real POST go through to FormSubmit.
+});
+</script>
+</body>
+</html>
