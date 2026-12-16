@@ -41,6 +41,7 @@ BOOKS = [
     ("woodsman", ["Ozark_Prepper_Book_4"]),
     ("water filter", ["Ozark_Prepper_Book_5"]),
     ("checklist", ["Ozark_Prepper_Emergency_Checklist"]),
+    ("printables", ["Ozark_Prepper_Printable_Preparedness_Pack"]),
 ]
 
 SUBJECTS = {
@@ -51,6 +52,7 @@ SUBJECTS = {
     "Ozark_Prepper_Book_5": "Your Ozark Prepper ebook: DIY 5-Gallon Water Filter",
     "Ozark_Prepper_Book_1-5": "Your Ozark Prepper ebook bundle: all 5 guides",
     "Ozark_Prepper_Emergency_Checklist": "Your Ozark Prepper Emergency Checklist (printable quick-reference)",
+    "Ozark_Prepper_Printable_Preparedness_Pack": "Your Ozark Prepper Printable Preparedness Pack",
 }
 
 
