@@ -1,17 +1,57 @@
 {
-  "water_filter": {
-    "name": "DIY 5-Gallon Water Filter Field Manual",
+  "solar": {
+    "name": "The Simplest Backup Solar Setup for Beginners",
     "price_cents": 499,
-    "url": "https://buy.stripe.com/3cIeVd63Xgtn75LbDjeUU0K"
+    "url": "https://buy.stripe.com/dRm14n8c56SNfCh7n3eUU0G"
+  },
+  "tight_budget": {
+    "name": "Starting Preps on a Tight Budget",
+    "price_cents": 999,
+    "url": "https://buy.stripe.com/eVqaEX1NH7WReyd9vbeUU0A"
   },
   "preserve_eggs": {
     "name": "How to Preserve Eggs for a Year Without Refrigeration",
-    "price_cents": 499,
+    "price_cents": 999,
     "url": "https://buy.stripe.com/dRm7sL63X1yt1Lr9vbeUU0I"
+  },
+  "woodsman": {
+    "name": "Arkansas Woodsman's Field Manual",
+    "price_cents": 1499,
+    "url": "https://buy.stripe.com/aFacN57812Cxcq536NeUU0J"
+  },
+  "water_filter": {
+    "name": "DIY 5-Gallon Water Filter",
+    "price_cents": 1499,
+    "url": "https://buy.stripe.com/6oUcN5boh3GBgGlazfeUU0D"
   },
   "bundle": {
     "name": "Ultimate Ozark Prepper Field Manual Bundle",
+    "price_cents": 3699,
+    "url": "https://buy.stripe.com/14A5kD63Xb93gGlgXDeUU0E"
+  },
+  "emergency_checklist": {
+    "name": "Ozark Prepper Emergency Checklist",
+    "price_cents": 499,
+    "url": "https://buy.stripe.com/00wbJ19g9dhb75L36NeUU0M"
+  },
+  "value_guide": {
+    "name": "Prepper Value Guide",
+    "price_cents": 2499,
+    "url": "https://buy.stripe.com/bJe7sLdwpcd79dT36NeUU0Q"
+  },
+  "monthly_newsletter": {
+    "name": "Prepper Monthly Newsletter",
     "price_cents": 799,
-    "url": "https://buy.stripe.com/14A8wP3VP2Cx9dT6iZeUU0L"
+    "url": "https://buy.stripe.com/28EcN51NHfpj2PvdLreUU0P"
+  },
+  "printables_pack": {
+    "name": "Prepper Printables Pack",
+    "price_cents": 1499,
+    "url": "https://buy.stripe.com/9B66oHfEx4KFdu97n3eUU0O"
+  },
+  "planning_templates_pack": {
+    "name": "Prepper Planning Templates Pack",
+    "price_cents": 1999,
+    "url": "https://buy.stripe.com/cNicN563X5OJ61HbDjeUU0N"
   }
 }
