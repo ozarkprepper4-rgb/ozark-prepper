@@ -5,6 +5,7 @@ Lead magnet: Emergency Water Filtration Guide
 """
 
 import smtplib
+import os
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 import datetime
@@ -13,8 +14,10 @@ class EmailAutomation:
     def __init__(self):
         self.smtp_server = 'smtp.gmail.com'
         self.smtp_port = 587
-        self.sender_email = 'destiny@ozarkprepper.com'
-        self.sender_password = 'test-deliver-2026'  # Replace with actual password
+        self.sender_email = 'ozarkprepper4@gmail.com'
+        # NEVER store a real password in this file. Read it from the vault or
+        # the environment at send time. If it is missing, refuse to send.
+        self.sender_password = os.environ.get("OZARK_GMAIL_APP_PASSWORD")
         
     def create_welcome_email(self, recipient_email, subscriber_name):
         """Send welcome email with free lead magnet"""
@@ -129,6 +132,8 @@ Don't miss out on this limited-time offer.
     
     def send_email(self, msg):
         """Send email via SMTP"""
+        if not self.sender_password:
+            return False, "Refusing to send: no Gmail app password configured (set OZARK_GMAIL_APP_PASSWORD)."
         try:
             server = smtplib.SMTP(self.smtp_server, self.smtp_port)
             server.starttls()
