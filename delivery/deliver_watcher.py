@@ -42,6 +42,8 @@ BOOKS = [
     ("water filter", ["Ozark_Prepper_Book_5"]),
     ("checklist", ["Ozark_Prepper_Emergency_Checklist"]),
     ("printables", ["Ozark_Prepper_Printable_Preparedness_Pack"]),
+    ("templates", ["Ozark_Prepper_Prepper_Planning_Templates_Pack"]),
+    ("value guide", ["Ozark_Prepper_Prepper_Value_Guide"]),
 ]
 
 SUBJECTS = {
