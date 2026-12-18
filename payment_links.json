@@ -3,96 +3,112 @@
     "product": "The Simplest Backup Solar Setup for Beginners (Ozark Prepper ebook)",
     "price_usd": 4.99,
     "url": "https://buy.stripe.com/dRm14n8c56SNfCh7n3eUU0G",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Starting Preps on a Tight Budget (Ozark Prepper ebook)",
     "price_usd": 9.99,
     "url": "https://buy.stripe.com/eVqaEX1NH7WReyd9vbeUU0A",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Preserve Eggs for a Year Without Refrigeration (Ozark Prepper ebook)",
     "price_usd": 9.99,
     "url": "https://buy.stripe.com/dRm7sL63X1yt1Lr9vbeUU0I",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Arkansas Woodsman's Field Manual (Ozark Prepper ebook)",
     "price_usd": 14.99,
     "url": "https://buy.stripe.com/aFacN57812Cxcq536NeUU0J",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "DIY 5-Gallon Water Filter (Ozark Prepper ebook)",
     "price_usd": 14.99,
     "url": "https://buy.stripe.com/6oUcN5boh3GBgGlazfeUU0D",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Ozark Prepper Bundle - All 5 Ebooks",
     "price_usd": 36.99,
     "url": "https://buy.stripe.com/14A5kD63Xb93gGlgXDeUU0E",
-    "active": true
+    "active": true,
+    "on_site": false
   },
   {
     "product": "Ozark Prepper Emergency Checklist (printable quick-reference)",
     "price_usd": 4.99,
     "url": "https://buy.stripe.com/00wbJ19g9dhb75L36NeUU0M",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Prepper Value Guide",
     "price_usd": 24.99,
     "url": "https://buy.stripe.com/bJe7sLdwpcd79dT36NeUU0Q",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Prepper Monthly Newsletter",
     "price_usd": 7.99,
     "url": "https://buy.stripe.com/28EcN51NHfpj2PvdLreUU0P",
-    "active": true
+    "active": true,
+    "on_site": false
   },
   {
     "product": "Prepper Printables Pack",
     "price_usd": 14.99,
     "url": "https://buy.stripe.com/9B66oHfEx4KFdu97n3eUU0O",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Prepper Planning Templates Pack",
     "price_usd": 19.99,
     "url": "https://buy.stripe.com/cNicN563X5OJ61HbDjeUU0N",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Ozark Prepper Bundle - All 5 Ebooks (second listing)",
     "price_usd": 36.99,
     "url": "https://buy.stripe.com/14A8wP3VP2Cx9dT6iZeUU0L",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Prepper Printables Pack (second listing)",
     "price_usd": 14.99,
     "url": "https://buy.stripe.com/3cIeVd63Xgtn75LbDjeUU0K",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Prepper Planning Templates Pack (second listing)",
     "price_usd": 19.99,
     "url": "https://buy.stripe.com/8x2bJ163X0upcq54aReUU0H",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "DIY 5-Gallon Water Filter (second listing)",
     "price_usd": 14.99,
     "url": "https://buy.stripe.com/aFa6oHcslelf4XD8r7eUU0z",
-    "active": true
+    "active": true,
+    "on_site": true
   },
   {
     "product": "Prepper Monthly Newsletter (second listing)",
     "price_usd": 7.99,
     "url": "https://buy.stripe.com/fZuaEX2RLa4Z75LePveUU0B",
-    "active": true
+    "active": true,
+    "on_site": true
   }
 ]
