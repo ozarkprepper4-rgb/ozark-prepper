@@ -88,13 +88,13 @@ These new products solve the problem of "where do I start?" for preparedness. Th
 
 ## What's Already in the Store
 I already have these products that you can grab:
-- Prepper Planning Templates Pack: https://buy.stripe.com/6oUcN5boh3GBgGlazfeUU0D
-- Prepper Printables Pack: https://buy.stripe.com/aFa6oHcslelf4XD8r7eUU0z
-- Prepper Monthly Newsletter: https://buy.stripe.com/28EcN51NHfpj2PvdLreUU0P
+- Prepper Planning Templates Pack: https://buy.stripe.com/8x2bJ163X0upcq54aReUU0H
+- Prepper Printables Pack: https://buy.stripe.com/3cIeVd63Xgtn75LbDjeUU0K
+- Prepper Monthly Newsletter: https://buy.stripe.com/fZuaEX2RLa4Z75LePveUU0B
 - Prepper Value Guide: https://buy.stripe.com/bJe7sLdwpcd79dT36NeUU0Q
 
 ## Next Steps
-"I'm adding more digital products based on the ideas from the videos. The goal is to get money into Stripe so I can start paying the bills. The new products are ready in the storefront now; the Stripe checkout links will go on next."
+"I'm adding more digital products based on the ideas from the videos. The goal is to get money into Stripe so I can start paying the bills. The new products are ready to buy. Each checkout link sits next to its own price below."
 
 *Download your new prepping tools today and take the next step toward being prepared.*
 
