@@ -14,6 +14,7 @@ It:
 If the page does not exist on disk yet, it stops - you must write the guide first.
 """
 import json
+import os
 import subprocess
 import sys
 import urllib.request
@@ -91,7 +92,9 @@ def indexnow(urls):
     payload = {"host": "ozarkprepper4-rgb.github.io", "key": KEY,
                "keyLocation": SITE + "/" + KEY + ".txt", "urlList": urls}
     data = json.dumps(payload).encode()
-    req = urllib.request.Request("https://api.indexnow.com/indexnow", data=data,
+    # api.indexnow.com may not resolve from some networks; Bing's host accepts it
+    endpoint = os.environ.get("INDEXNOW_ENDPOINT", "https://www.bing.com/indexnow")
+    req = urllib.request.Request(endpoint, data=data,
                                 headers={"Content-Type": "application/json"})
     try:
         r = urllib.request.urlopen(req, timeout=20)
