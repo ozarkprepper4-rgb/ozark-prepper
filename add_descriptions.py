@@ -18,10 +18,32 @@ import html
 ROOT = pathlib.Path("/home/destiny/Obsidian/Destiny/Ozark_Prepper_Website")
 SKIP_PREFIXES = ("ebooks_build/", "web/", "content/websites/")
 SKIP_NAMES = {
-    "google8d3d58dbd68cb0ed.html", "thank-you.html", "newsletter-thank-you.html",
-    "privacy.html", "terms.html", "refund.html",
+    "google8d3d58dbd68cb0ed.html", "newsletter-thank-you.html",
+}
+# Pages whose business needs a description before they can be checked, and that
+# no one reads in search results. They get a description but not an index entry.
+NOINDEX = {"thank-you.html", "newsletter-thank-you.html"}
+# The legal pages carry a plain one-word title, so a description built from the
+# title would be useless in search results. Write the real one by hand instead:
+# what the page is for, in a reader's words.
+MANUAL_DESCRIPTIONS = {
+    "privacy.html":
+        "How Ozark Prepper handles your information: we collect nothing on these pages, "
+        "Stripe handles payments, and we never sell your data.",
+    "terms.html":
+        "The plain-English rules for using Ozark Prepper: what you get with an ebook, "
+        "your license to keep and print it, refunds, and affiliate links.",
+    "refund.html":
+        "Ozark Prepper's 14-day refund promise for digital ebooks: how to ask, how fast "
+        "Stripe returns the money, and who handles refunds on affiliate purchases.",
 }
 FALLBACK = "Free Ozark Prepper guide and resources."
+MIN_DESC = 80
+
+
+def has_long_description(text: str) -> bool:
+    m = re.search(r'<meta name="description"[^>]+content="([^"]*)"', text, re.I)
+    return bool(m and len(m.group(1).strip()) >= 80)
 
 
 def title_of(text: str) -> str:
@@ -37,7 +59,7 @@ def title_of(text: str) -> str:
 def description_for(title: str) -> str:
     if not title:
         return FALLBACK
-    # strip prices and " - Ozark Prepper Store" style suffixes so descriptions
+    # strip prices
     # do not quote prices that may change, and do not mislabel a page
     t = re.sub(r"\s*[-\u2014|]\s*\$\d+(?:\.\d{2})?\s*$", "", title)
     t = re.sub(r"\s*-\s*Ozark Prepper Store$", "", t, flags=re.I)
@@ -56,11 +78,26 @@ def main(write: bool) -> int:
         if rel.startswith(SKIP_PREFIXES) or p.name in SKIP_NAMES:
             continue
         text = p.read_text(encoding="utf-8", errors="replace")
-        if re.search(r'<meta name="description"[^>]+content="[^"]+"', text, re.I):
+        # Already has a real, long description somewhere on the page: leave it.
+        if has_long_description(text) and p.name not in MANUAL_DESCRIPTIONS:
             continue
+        # The hand-written one is already in place.
+        if p.name in MANUAL_DESCRIPTIONS:
+            cur = re.search(r'content="([^"]*)"', text, re.I)
+            if cur and cur.group(1) in MANUAL_DESCRIPTIONS.values():
+                continue
         title = title_of(text)
-        desc = description_for(title)
+        if len(MANUAL_DESCRIPTIONS.get(p.name, "")) < MIN_DESC:
+            # A short title ("Blog", "Refund Policy") makes a useless tag. Turn
+            # it into a sentence: what it is plus what you get on the page.
+            title = (title + ". Free Ozark Prepper guide and resources, in plain "
+                     "language, written for people who need it to be simple.")
+        desc = MANUAL_DESCRIPTIONS.get(p.name) or description_for(title)
         tag = f'<meta name="description" content="{html.escape(desc, quote=True)}">'
+        if p.name in NOINDEX and "noindex" not in text.lower():
+            # tell search engines this is a thank-you / transaction page
+            at = text.lower().index("<head>") + 6
+            text = text[:at] + '\n<meta name="robots" content="noindex">' + text[at:]
         # insert after the <title>...</title> if present, else after <meta name="viewport">
         m = re.search(r"</title>", text, re.I)
         if m:
